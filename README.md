@@ -326,3 +326,22 @@ When inputs are missing, stale, conflicting or unreliable, show the reason and a
 The canonical product identity is **PUI89 Sentinel — All-Terrain Inspection Robot Dog**: a supervised quadruped for environmental inspection, situational awareness and evidence capture. RGB, depth, thermal and 360° LiDAR are research sensor modalities/candidates, not confirmation that these sensors are purchased, installed or calibrated. All-terrain mobility, endurance and field performance remain unvalidated. Narcotics detection/screening, X-ray screening and related forensic spectra/datasets are outside current scope.
 
 The first hardware-cost estimate remains **TBD** until the supervised mission, operating envelope, quadruped base, payload, sensor configuration, exact parts, origin evidence and dated quotations are defined. See the [six-product BOM and cost framework](https://github.com/Pui89/PUI89-Research/blob/main/docs/PROTOTYPE_BOM_AND_COST_FRAMEWORK.md).
+
+
+## Responsible Product Design
+
+Sentinel is a supervised inspection concept. A human operator defines and approves the mission and remains responsible for interpreting inspection findings and deciding follow-up actions.
+
+- **Human-approved operation:** do not begin a mission or enter a restricted area without operator authorisation and applicable site permission.
+- **Safe stop and fault handling:** stop or enter the defined safe state when critical sensing, localisation, communications, power or mobility becomes unreliable; report the fault and request human assessment rather than continuing blindly.
+- **Uncertainty and inspection claims:** distinguish detected observations from inferred conditions. Never declare an area safe, structurally sound or free of hazards solely from AI output.
+- **Privacy and scope:** collect only information needed for the authorised inspection; avoid unrelated people, spaces and data. Narcotics/X-ray screening is outside the current product scope.
+- **Evidence honesty:** candidate RGB, depth, thermal and 360° LiDAR modalities are not proof of installed or calibrated sensors; all-terrain performance remains unvalidated.
+
+| Evidence area | Current status | Evidence rule |
+|---|---|---|
+| Responsible requirements | DOCUMENTED | This README and linked inspection/safety requirements |
+| Responsible-feature implementation | NOT YET VERIFIED | Requires traceable integrated-system evidence |
+| Responsible-feature testing | NOT YET VERIFIED | Requires recorded fault, mission and field/bench test results |
+
+Do not infer IMPLEMENTED or TESTED from a proposed mission rule, sensor list, simulation or concept render.
