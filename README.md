@@ -326,3 +326,8 @@ When inputs are missing, stale, conflicting or unreliable, show the reason and a
 The canonical product identity is **PUI89 Sentinel — All-Terrain Inspection Robot Dog**: a supervised quadruped for environmental inspection, situational awareness and evidence capture. RGB, depth, thermal and 360° LiDAR are research sensor modalities/candidates, not confirmation that these sensors are purchased, installed or calibrated. All-terrain mobility, endurance and field performance remain unvalidated. Narcotics detection/screening, X-ray screening and related forensic spectra/datasets are outside current scope.
 
 The first hardware-cost estimate remains **TBD** until the supervised mission, operating envelope, quadruped base, payload, sensor configuration, exact parts, origin evidence and dated quotations are defined. See the [six-product BOM and cost framework](https://github.com/Pui89/PUI89-Research/blob/main/docs/PROTOTYPE_BOM_AND_COST_FRAMEWORK.md).
+
+
+## Current inspection scope and historical screening archive
+
+The active Sentinel product is the **PUI89 Sentinel — All-Terrain Inspection Robot Dog**, a human-supervised quadruped for authorised environmental and industrial inspection. Narcotics screening, X-ray, forensic spectra/datasets, chemical identification and enforcement are excluded. Historical screening-era documents, code and workflow definitions are retained only for traceability and are indexed in [Legacy Screening Archive Notice](docs/legacy-screening/README.md). Their presence does not indicate active functionality or approval.

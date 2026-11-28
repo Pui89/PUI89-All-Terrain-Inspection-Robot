@@ -1,43 +1,40 @@
-# PUI89 Product Engineering Standard — Multimodal Screening AI
+# PUI89 Sentinel — Product Engineering Standard
 
-**Product direction:** auditable multimodal screening and evidence triage for trained human reviewers.  
-**Status rule:** a model score is not proof of a substance identity, illegality, intent, or wrongdoing.
+**Canonical identity:** PUI89 Sentinel — All-Terrain Inspection Robot Dog  
+**Status:** Proposed inspection-product engineering baseline; not a completed design, physical prototype, safety approval or certification.
 
-## Product promise
+## 1. Mission and scope
 
-Combine available input modalities into a transparent decision-support workflow that exposes missing evidence, conflicting signals, uncertainty, and reasons for escalation. The system must be allowed to abstain.
+Sentinel is a human-supervised quadruped concept for authorised environmental, industrial, infrastructure, logistics and selected outdoor inspection. Its purpose is to help an authorised operator observe conditions and capture traceable inspection evidence.
 
-## Architecture boundaries
+Active scope: terrain and obstacle awareness, localisation/mapping research, environmental observation, inspection workflow, sensor-health monitoring, uncertainty reporting and human-reviewed evidence capture.
 
-1. **Input quality:** validate file types, sensor metadata, timestamps, calibration status, and input completeness before inference.
-2. **Single-modality baselines:** evaluate each modality independently to establish what it contributes.
-3. **Fusion:** compare a fusion method against single-modality baselines using the same leakage-safe split.
-4. **Evidence trace:** link every output to input identifiers, model versions, processing steps, confidence/uncertainty, and reviewer action.
-5. **Abstention:** escalate when inputs are missing, conflicting, out of distribution, or below a pre-registered quality threshold.
-6. **Human review:** no automated output alone should determine arrest, punishment, denial of rights, or a definitive claim about an unknown substance.
-7. **Privacy and security:** minimize retained sensitive data, control access, protect audit logs, and document retention/deletion behavior.
+Explicit exclusions: narcotics detection/screening, X-ray screening or payloads, related datasets/forensic spectra, chemical identification and enforcement. These are retired historical work and are not Sentinel product requirements.
 
-## Required evaluation gates
+Sentinel must not infer that a site is safe to enter from RGB, depth, thermal, LiDAR or AI outputs alone. It is not a hazardous-area entry authority, emergency responder, autonomous security/enforcement system or replacement for certified instruments and competent site procedures.
 
-- Clearly distinguish real, synthetic, simulated, and unverified data.
-- Use source-aware and subject/device/session-aware splits where relevant; prevent near-duplicate and provenance leakage.
-- Report per-class precision/recall, confusion matrices, calibration, false-positive/false-negative costs, abstention coverage/risk, missing-modality performance, and robustness under corrupted or conflicting inputs.
-- Compare unimodal baselines against fusion; fusion is only an improvement if held-out evidence supports it.
-- Test malformed inputs, adversarially misleading metadata, sensor drift, missing channels, distribution shift, and safe failure behavior.
-- Include subgroup analysis only when lawful, ethically appropriate, adequately powered, and supported by valid labels.
+## 2. Engineering requirements
 
-## Release blockers
+Before hardware selection, define authorised mission types, users, sites and operating design domain; body dimensions, mass, centre of gravity, payload and service access; leg geometry, joint limits, gait modes, speed, slope, step and terrain boundaries; stability margin, fall detection, recovery and safe handling; sensor modalities, placement, blind spots, calibration and occlusion; compute, power, battery, thermal and communication budgets; operator controls, emergency stop, local status and supervision boundary; environmental and transport limits; maintenance and lifecycle.
 
-Do not claim reliable real-substance identification unless validated with suitable ground-truth samples, controlled procedures, and independent testing. Synthetic-only metrics must never be presented as real-world accuracy. Do not present model outputs as legal findings.
+All numerical values must be justified by calculations, component data or test evidence. Unknown limits remain TBD; do not invent operating capability.
 
-## Model and license policy
+## 3. Safety architecture
 
-Keep large weights out of Git history. Record model source/revision, checksum, license and commercial-use implications, training data provenance, compute needs, and known limitations. Avoid automatic large downloads and training in CI.
+Use layered protection: accountable human operator and clear operating-zone permissions; independent emergency stop and safety supervision; deterministic actuator limits, watchdogs and fault-state management; perception/localisation as fallible information sources; mechanical/electrical protection, guarded pinch points, battery protection and safe charging.
 
-## Product-grade release evidence
+AI perception must not be the sole protection against falls, collisions or unsafe entry. Loss of localisation, sensor health, communication or actuator feedback must trigger a documented restricted or safe state. No unexpected restart after a safety fault.
 
-Each release should include an auditable evaluation report, data and model cards, privacy/security review, dependency/license inventory, reviewer workflow, uncertainty/abstention tests, and rollback instructions.
+## 4. Verification and validation
 
-## Current truthfulness rule
+Plan and record static geometry, mass, centre-of-gravity and stability calculations; leg/joint pinch, crush and entanglement review; simulation of terrain, slope, step, slip, fall and recovery; sensor field-of-view, calibration, occlusion and environmental degradation tests; actuator, encoder, IMU, battery, thermal and communication fault injection; independent E-stop and restart-inhibit verification; controlled low-speed bench and terrain tests only after competent safety review; operator usability and emergency-response review.
 
-A dashboard, rule-based workflow, synthetic evaluation, trained classifier, validated sensor pipeline, and real-world screening deployment are distinct maturity levels. State the actual level and evidence for every release.
+Separate synthetic, simulated, bench, field and independently certified evidence. A passing software test does not establish quadruped stability or field safety.
+
+## 5. Manufacturing and service package
+
+Prepare controlled CAD/drawings, material and tolerance specifications, leg/actuator interfaces, electrical schematics, wiring/protection, verified BOM, supplier-origin evidence, DFM/DFA review, assembly instructions, inspection criteria, service procedures, spare-parts strategy and traceability. No supplier, part, price, origin or production commitment is approved by this document.
+
+## 6. Current status
+
+Historical screening-era artefacts remain in the repository and are indexed in the Legacy Screening Archive Notice. They are not the active product scope. Physical quadruped integration, gait, terrain capability, endurance, sensor calibration, emergency stopping and field performance remain NOT VERIFIED / NOT VALIDATED.
