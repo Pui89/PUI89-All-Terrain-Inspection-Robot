@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "product_id": "PUI89-SENTINEL",
+  "product_name": "PUI89 Sentinel — All-Terrain Inspection Robot Dog",
+  "architecture": "four_legged_quadruped",
+  "operating_mode": "human_supervised",
+  "lifecycle_status": "independent_initiative",
+  "control_policy": {
+    "evidence_required_for_gate_pass": true,
+    "ai_direct_actuator_authority": false,
+    "unknown_observation_policy": "abstain_and_escalate",
+    "china_origin_or_controlled_dependency": "REJECT",
+    "commercial_rights_unverified": "HOLD",
+    "paid_services_or_procurement_without_approval": "PROHIBITED",
+    "main_merge_deploy_ci_or_physical_actuation_without_approval": "PROHIBITED"
+  },
+  "evidence_classes": [
+    "ANALYSIS",
+    "SOFTWARE_TEST",
+    "SIMULATION",
+    "BENCH_TEST",
+    "CONTROLLED_ROBOT_TEST",
+    "SITE_PILOT",
+    "INDEPENDENT_ASSESSMENT"
+  ],
+  "data_classes": [
+    "REAL_ROBOT",
+    "THIRD_PARTY_REFERENCE",
+    "SIMULATION",
+    "SYNTHETIC"
+  ],
+  "stages": [
+    {
+      "id": "F0",
+      "name": "Product boundary",
+      "status": "SPECIFIED",
+      "required_evidence": [
+        "product_charter",
+        "intended_use",
+        "exclusions",
+        "configuration_id"
+      ],
+      "gate": "scope_review"
+    },
+    {
+      "id": "F1",
+      "name": "Customer discovery",
+      "status": "NOT_STARTED",
+      "required_evidence": [
+        "target_user_interviews",
+        "site_workflow",
+        "pain_evidence",
+        "buyer_map",
+        "willingness_to_pay_evidence"
+      ],
+      "gate": "customer_problem_confirmed"
+    },
+    {
+      "id": "F2",
+      "name": "Product requirements and ODD",
+      "status": "DOCUMENTED_INPUTS_OPEN",
+      "required_evidence": [
+        "approved_prs",
+        "site_survey",
+        "odd_table",
+        "hazard_analysis",
+        "acceptance_criteria"
+      ],
+      "gate": "requirements_odd_approved"
+    },
+    {
+      "id": "F3",
+      "name": "System and mechanical engineering",
+      "status": "INPUTS_OPEN",
+      "required_evidence": [
+        "dimensioned_cad",
+        "joint_kinematics",
+        "mass_cog_inertia_register",
+        "payload_definition",
+        "power_architecture",
+        "safety_concept"
+      ],
+      "gate": "configuration_baseline_review"
+    },
+    {
+      "id": "F4",
+      "name": "Data factory",
+      "status": "PIPELINE_SPECIFIED",
+      "required_evidence": [
+        "resource_rights_register",
+        "origin_control_review",
+        "checksums",
+        "sensor_sync_qa",
+        "annotation_guide",
+        "grouped_split_manifest"
+      ],
+      "gate": "data_rights_and_quality_approved"
+    },
+    {
+      "id": "F5",
+      "name": "AI model factory",
+      "status": "PIPELINE_SPECIFIED",
+      "required_evidence": [
+        "baseline_report",
+        "model_card",
+        "reproducible_training_config",
+        "per_condition_metrics",
+        "calibration_ood_report",
+        "failure_analysis",
+        "resource_profile"
+      ],
+      "gate": "model_benchmark_review"
+    },
+    {
+      "id": "F6",
+      "name": "Physical engineering",
+      "status": "NOT_ESTABLISHED",
+      "required_evidence": [
+        "verified_component_datasheets",
+        "actuator_sizing",
+        "battery_power_analysis",
+        "prototype_configuration_record",
+        "service_design"
+      ],
+      "gate": "design_build_review"
+    },
+    {
+      "id": "F7",
+      "name": "Verification and safety",
+      "status": "NOT_ESTABLISHED",
+      "required_evidence": [
+        "simulation_report",
+        "bench_report",
+        "controlled_robot_test_report",
+        "risk_controls",
+        "residual_risk_review"
+      ],
+      "gate": "verification_safety_approval"
+    },
+    {
+      "id": "F8",
+      "name": "Manufacturing transfer",
+      "status": "NOT_ESTABLISHED",
+      "required_evidence": [
+        "released_drawings",
+        "released_bom",
+        "approved_source_register",
+        "assembly_instructions",
+        "inspection_plan",
+        "traceability_plan",
+        "service_manual"
+      ],
+      "gate": "manufacturing_handoff_review"
+    },
+    {
+      "id": "F9",
+      "name": "Pilot and commercial release",
+      "status": "NOT_ESTABLISHED",
+      "required_evidence": [
+        "site_pilot_acceptance",
+        "operator_training",
+        "support_spares_plan",
+        "regulatory_review",
+        "unit_economics",
+        "commercial_release_approval"
+      ],
+      "gate": "formal_product_release"
+    }
+  ],
+  "no_claims": [
+    "factory_ready",
+    "production_ready",
+    "all_terrain_validated",
+    "safe_for_hazardous_atmospheres",
+    "customer_validated",
+    "certified",
+    "available_for_sale"
+  ]
+}
