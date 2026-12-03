@@ -209,12 +209,22 @@ def main():
     a=sub.add_parser("audit"); a.add_argument("--manifest",type=Path,default=ROOT/"sentinel-perception/manifest.csv"); a.add_argument("--require-ready",action="store_true")
     s=sub.add_parser("split"); s.add_argument("--manifest",type=Path,default=ROOT/"sentinel-perception/manifest.csv"); s.add_argument("--seed",type=int,default=89)
     t=sub.add_parser("train-eval"); t.add_argument("--manifest",type=Path,required=True); t.add_argument("--epochs",type=int,default=20); t.add_argument("--batch-size",type=int,default=16); t.add_argument("--seed",type=int,default=89); t.add_argument("--output",type=Path,default=ROOT/"runs/sentinel-perception")
+    r=sub.add_parser("run",help="intake, rights/label gate, split, train and held-out test")
+    r.add_argument("--images",type=Path,required=True); r.add_argument("--manifest",type=Path,default=ROOT/"sentinel-perception/manifest.csv")
+    r.add_argument("--epochs",type=int,default=20); r.add_argument("--batch-size",type=int,default=16); r.add_argument("--seed",type=int,default=89)
+    r.add_argument("--output",type=Path,default=ROOT/"runs/sentinel-perception")
     x=p.parse_args()
     try:
         if x.cmd=="intake": intake(x.images,x.manifest)
         elif x.cmd=="audit": return audit(x.manifest,x.require_ready)
         elif x.cmd=="split": split_groups(x.manifest,x.seed)
         elif x.cmd=="train-eval": train_eval(x.manifest,x.epochs,x.batch_size,x.seed,x.output)
+        elif x.cmd=="run":
+            intake(x.images,x.manifest)
+            status=audit(x.manifest,True)
+            if status: return status
+            split_groups(x.manifest,x.seed)
+            train_eval(x.manifest.with_name(x.manifest.stem+"_split.csv"),x.epochs,x.batch_size,x.seed,x.output)
         return 0
     except Exception as e:
         print(f"BLOCKED: {e}",file=sys.stderr); return 2
