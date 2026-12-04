@@ -382,3 +382,48 @@ Topic IDs and titles above follow the central register. Lecturer participation a
 - [Thai Annotation Handbook v1.0](docs/evidence/PUI89_ANNOTATION_HANDBOOK_v1.th.md)
 
 Handbook status is SPECIFIED. It defines labels and review rules; it does not mean data has been acquired, annotated, tested or validated.
+
+<!-- PUI89_DAILY_PROGRESS:START -->
+## PUI89 project intelligence dashboard
+
+**🟠 45% — Foundation and prototype stage** · **Evidence score:** 45/100  
+**Evidence coverage:** 88% of readiness gates have non-zero credits · **Coverage-derived confidence:** High  
+**Review:** 05 December 2026 06:31 (Asia/Bangkok) · **Cycle:** Daily  
+**Progress:** 🟦🟦🟦🟦🟦🟦🟦🟦🟦⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ 45%
+
+This is an evidence-weighted readiness estimate, not code completion, product certification, field validation or commercial performance. Scores do not increase with time. Credits change only after human review of traceable evidence.
+
+| Readiness gate | Evidence credit | Visual score |
+|---|---:|---|
+| Purpose & requirements | 9/10 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜ |
+| Architecture & engineering | 9/10 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜ |
+| Working software baseline | 9/15 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜ |
+| Reproducible tests & evaluation | 12/15 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜ |
+| Integrated product prototype | 0/15 | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ |
+| Safety & real-world validation | 2/15 | 🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ |
+| Licensing & regulatory readiness | 2/10 | 🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜ |
+| Release package & support | 2/10 | 🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜ |
+| **Total** | **45/100** | **🟦🟦🟦🟦🟦🟦🟦🟦🟦⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜** |
+
+### Monthly history (latest snapshot per month)
+| Month | Score | Graph |
+|---|---:|---|
+| 2026-12 | 45% | 🟦🟦🟦🟦🟦🟦🟦🟦🟦⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ |
+
+### Shared AI Core integration
+**0% verified** (0/6 integration controls). Only controls marked verified with a supporting evidence_ref count. See docs/shared-ai-core-integration.json.
+
+### Security and repository health
+🟢 No high-confidence private-key, GitHub-token or AWS-access-key patterns detected by this limited scan.
+
+- Licence file: present
+- Security policy: present
+- Dependency manifests: 2 detected
+- Workflow files: 33 detected
+- Review details: docs/project-health-latest.json
+
+**Next milestone:** Add traceable, reproducible evidence for: Integrated product prototype.
+
+**Limitations:** This automated check is a first-line repository review, not a complete security audit, licence opinion, dependency vulnerability scan, branch-ruleset verification or physical safety validation. Software tests and simulations do not establish a built, certified or field-tested robot.
+
+<!-- PUI89_DAILY_PROGRESS:END -->
