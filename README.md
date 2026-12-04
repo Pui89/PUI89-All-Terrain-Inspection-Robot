@@ -349,3 +349,15 @@ Sentinel must be understandable to engineers and operators, straightforward to m
 **Evidence boundary:** no physical prototype, validated gait, all-terrain capability, field deployment or certification is claimed.
 
 **Mass-production gate:** document prototype verification, safety/reliability testing, manufacturing quality readiness, applicable regulatory approvals and accepted pilot production before authorization.
+
+## Reinforcement Learning & Research Links
+
+**Status: proposed simulation research direction only.** RL may be studied for quadruped balance, foothold selection, rough-terrain adaptation, obstacle negotiation and recovery after loss of balance. A third-party quadruped policy is a research comparator—not a PUI89 Sentinel controller or proof of hardware compatibility. Physical actuation remains out of scope until separately engineered and safety-validated.
+
+- [Hugging Face — ANYmal-D PPO rough-terrain policy](https://huggingface.co/cagataydev/strands-isaaclab-anymald-rough-policy) — comparator only; exact licence, checkpoint provenance, dependencies and commercial-use rights remain **HOLD**.
+- [PUI89-Research — six-project Q1 publication programme](https://github.com/Pui89/PUI89-Research/tree/main/docs/q1-publication)
+- [Six-project study blueprints](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PROJECT_STUDY_BLUEPRINTS.md)
+- [End-to-end research plans](https://github.com/Pui89/PUI89-Research/tree/main/docs/q1-publication/end-to-end)
+- [Existing Hugging Face model integration notes](docs/HUGGING_FACE_MODEL_INTEGRATION.md)
+
+**Resource rule:** free access is not commercial permission. Verify exact files, upstream source authority, licence, commercial ML rights, non-China origin/control and dependencies before use. Free local compute only; no paid API, subscription or hosted GPU.
