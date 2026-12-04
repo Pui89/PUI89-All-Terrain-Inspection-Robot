@@ -361,3 +361,16 @@ Sentinel must be understandable to engineers and operators, straightforward to m
 - [Existing Hugging Face model integration notes](docs/HUGGING_FACE_MODEL_INTEGRATION.md)
 
 **Resource rule:** free access is not commercial permission. Verify exact files, upstream source authority, licence, commercial ML rights, non-China origin/control and dependencies before use. Free local compute only; no paid API, subscription or hosted GPU.
+
+## Canonical Q1 Research Topics & Academic Collaboration
+
+The two candidate studies for Sentinel are maintained in the central PUI89-Research register. Sentinel remains a four-legged inspection robot; narcotics/X-ray screening is excluded. These are proposed topics, not confirmed novelty or completed experiments.
+
+1. **S01 — Multimodal Terrain-State Estimation and Slip-Aware Locomotion for a Quadruped Inspection Robot**
+2. **S02 — Balance-Loss Prediction and Recovery-State Assessment for Safe Quadruped Inspection**
+
+- [Canonical 12-topic Q1 portfolio and lecturer collaboration framework](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_12_TOPIC_Q1_RESEARCH_AND_COLLABORATION_FRAMEWORK_2026-12-05.md)
+- [Sentinel end-to-end research plan](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/end-to-end/02-pui89-sentinel.md)
+- [Six-project study blueprints](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PROJECT_STUDY_BLUEPRINTS.md)
+
+Topic IDs and titles above follow the central register. Lecturer participation and authorship remain unconfirmed until explicitly agreed.
