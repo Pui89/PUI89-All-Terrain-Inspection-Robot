@@ -374,3 +374,11 @@ The two candidate studies for Sentinel are maintained in the central PUI89-Resea
 - [Six-project study blueprints](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PROJECT_STUDY_BLUEPRINTS.md)
 
 Topic IDs and titles above follow the central register. Lecturer participation and authorship remain unconfirmed until explicitly agreed.
+
+
+## Dataset Annotation & Evidence
+
+- [Product-specific Annotation Handbook v1.0](docs/evidence/PUI89_ANNOTATION_HANDBOOK_v1.md)
+- [Thai Annotation Handbook v1.0](docs/evidence/PUI89_ANNOTATION_HANDBOOK_v1.th.md)
+
+Handbook status is SPECIFIED. It defines labels and review rules; it does not mean data has been acquired, annotated, tested or validated.
