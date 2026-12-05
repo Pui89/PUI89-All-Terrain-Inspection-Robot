@@ -392,8 +392,9 @@ Use the common 12-system architecture: multimodal perception; evidence-grounded 
 Retain the four-legged quadruped inspection architecture. Develop disturbance-aware dynamic balance, gait adaptation, foothold selection, terrain classification, obstacle negotiation, recovery after loss of balance, predictive actuator/mechanical fault detection, energy-aware locomotion, supervised mission planning, 3D mapping and inspection-anomaly evidence. Do not change Sentinel into a morphobot. Narcotics detection, X-ray screening and enforcement remain out of scope. Hazardous missions require human supervision.
 
 ### Research topics
-- **Topic 3:** Adaptive Quadruped Locomotion and Terrain Interaction.
-- **Topic 4:** Balance Recovery and Predictive Failure-Aware Control.
+
+- **Paper 1 (recovered title; verify against original sent copy):** Open-Set Multimodal Perception and Evidence-Grounded Anomaly Detection for All-Terrain Robotic Inspection.
+- **Paper 2 (recovered title; verify against original sent copy):** Uncertainty-Aware Multimodal Perception for Autonomous Mobile Inspection in Challenging Outdoor Environments: A Framework for Quadruped Inspection Robots.
 
 ### Evaluation gates
 Start with reproducible simulation and defined load/terrain/disturbance scenarios. Measure balance-recovery success, fall frequency, foothold error, obstacle success, energy per distance, mapping quality and fault-detection performance. Define mass, payload, speed, slope, step height, endurance and environmental limits from engineering analysis. Conduct controlled physical tests only when a prototype and safe test facility exist. No all-terrain, autonomy or field-reliability claim without evidence.
