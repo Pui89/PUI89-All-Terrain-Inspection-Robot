@@ -382,3 +382,9 @@ Topic IDs and titles above follow the central register. Lecturer participation a
 - [Thai Annotation Handbook v1.0](docs/evidence/PUI89_ANNOTATION_HANDBOOK_v1.th.md)
 
 Handbook status is SPECIFIED. It defines labels and review rules; it does not mean data has been acquired, annotated, tested or validated.
+
+## 2027–2028 engineering upgrade direction
+
+Sentinel remains a **four-legged quadruped inspection robot**. The next research and engineering priorities are balance under disturbances, recovery after loss of balance, obstacle negotiation, terrain adaptation, foothold selection, locomotion energy budgeting, supervised mission planning, 3D mapping and inspection anomaly evidence. The quadruped form factor is retained; this programme does not turn Sentinel into a morphobot or a different robot architecture.
+
+Begin with simulation and measurable load/terrain test cases, then controlled physical tests only when a prototype and safe test environment exist. Define payload, mass, speed, slope, step, endurance and environmental limits from engineering analysis rather than assumptions. Human supervision remains mandatory for hazardous inspection. Narcotics detection, X-ray screening and enforcement remain out of scope. No all-terrain capability or field reliability is claimed without evidence.
