@@ -383,14 +383,17 @@ Topic IDs and titles above follow the central register. Lecturer participation a
 
 Handbook status is SPECIFIED. It defines labels and review rules; it does not mean data has been acquired, annotated, tested or validated.
 
-## 2027–2028 engineering upgrade direction
+## 2027–2028 Unified System Upgrade
 
-Sentinel remains a **four-legged quadruped inspection robot**. The next research and engineering priorities are balance under disturbances, recovery after loss of balance, obstacle negotiation, terrain adaptation, foothold selection, locomotion energy budgeting, supervised mission planning, 3D mapping and inspection anomaly evidence. The quadruped form factor is retained; this programme does not turn Sentinel into a morphobot or a different robot architecture.
+### Shared PUI89 engineering systems
+Use the common 12-system architecture: multimodal perception; evidence-grounded world model; calibrated uncertainty and abstention; predictive intelligence; adaptive planning; independent safety and verification; fault detection and recovery; energy intelligence; human–machine interaction; cybersecurity and privacy; diagnostics and maintainability; and evidence-led validation. These are reusable platform capabilities, not additional products. Product integration remains PROPOSED/SPECIFIED until evidenced.
 
-Begin with simulation and measurable load/terrain test cases, then controlled physical tests only when a prototype and safe test environment exist. Define payload, mass, speed, slope, step, endurance and environmental limits from engineering analysis rather than assumptions. Human supervision remains mandatory for hazardous inspection. Narcotics detection, X-ray screening and enforcement remain out of scope. No all-terrain capability or field reliability is claimed without evidence.
+### Sentinel-specific engineering priorities
+Retain the four-legged quadruped inspection architecture. Develop disturbance-aware dynamic balance, gait adaptation, foothold selection, terrain classification, obstacle negotiation, recovery after loss of balance, predictive actuator/mechanical fault detection, energy-aware locomotion, supervised mission planning, 3D mapping and inspection-anomaly evidence. Do not change Sentinel into a morphobot. Narcotics detection, X-ray screening and enforcement remain out of scope. Hazardous missions require human supervision.
 
-## 2027–2028 engineering upgrade direction
+### Research topics
+- **Topic 3:** Adaptive Quadruped Locomotion and Terrain Interaction.
+- **Topic 4:** Balance Recovery and Predictive Failure-Aware Control.
 
-Sentinel remains a **four-legged quadruped inspection robot**. Priorities are balance under disturbances, recovery after loss of balance, obstacle negotiation, terrain adaptation, foothold selection, locomotion energy budgeting, supervised mission planning, 3D mapping and inspection anomaly evidence. The quadruped form factor is retained; Sentinel is not being changed into a morphobot or another robot architecture.
-
-Begin with simulation and measurable load/terrain test cases, then controlled physical tests only when a prototype and safe test environment exist. Define payload, mass, speed, slope, step, endurance and environmental limits from engineering analysis. Human supervision remains mandatory for hazardous inspection. Narcotics detection, X-ray screening and enforcement remain out of scope. No all-terrain capability or field reliability is claimed without evidence.
+### Evaluation gates
+Start with reproducible simulation and defined load/terrain/disturbance scenarios. Measure balance-recovery success, fall frequency, foothold error, obstacle success, energy per distance, mapping quality and fault-detection performance. Define mass, payload, speed, slope, step height, endurance and environmental limits from engineering analysis. Conduct controlled physical tests only when a prototype and safe test facility exist. No all-terrain, autonomy or field-reliability claim without evidence.
