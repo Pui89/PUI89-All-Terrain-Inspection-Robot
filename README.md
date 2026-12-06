@@ -409,3 +409,10 @@ Begin with simulation and measurable load/terrain test cases, then controlled ph
 ![PUI89 Sentinel 4D time-sequenced concept visualization](docs/images/pui89-sentinel-4d-concept-sequence.svg)
 
 This 4D visual is a **concept storyboard**: a product/system concept shown across four ordered states (3D concept + time dimension). It is not a literal fourth spatial dimension, animated simulation, measured trajectory, physical prototype or verified performance result. The sequence communicates the intended workflow only; hardware geometry, timing, sensor behaviour and performance remain subject to engineering design and validation. **CONCEPT VISUALIZATION — NOT VALIDATED TEST EVIDENCE.**
+
+
+## ALARI — Adaptive Locomotion & Autonomous Recovery Intelligence
+
+[Sentinel ALARI specification](docs/ALARI_SENTINEL_QUADRUPED_LOCOMOTION_RECOVERY_V0.1.md) · [ภาษาไทย](docs/ALARI_SENTINEL_QUADRUPED_LOCOMOTION_RECOVERY_V0.1.th.md) · [Shared AI Core research specification](https://github.com/Pui89/PUI89-Shared-AI-Core/blob/main/docs/research/PUI89_ALARI_ADAPTIVE_LOCOMOTION_AUTONOMOUS_RECOVERY_V0.1.md)
+
+The branch adds a fail-closed, dependency-free decision-assessment module at `src/pui89_e2e/alari.py` and unit tests at `tests/test_alari.py`. It does not control actuators or execute recovery. Simulation, RL, hardware integration and physical validation remain not implemented.
