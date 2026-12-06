@@ -300,3 +300,10 @@ Sentinel ยังคงเป็น **หุ่นยนต์ตรวจส�
 ![ภาพแนวคิด 4D ตามลำดับเวลา PUI89 Sentinel](docs/images/pui89-sentinel-4d-concept-sequence.svg)
 
 ภาพ 4D นี้เป็น **ภาพลำดับแนวคิด (Concept Storyboard)** แสดงแนวคิดผลิตภัณฑ์/ระบบผ่านสถานะ 4 ช่วงตามลำดับเวลา (แนวคิด 3D + มิติเวลา) ไม่ใช่มิติพื้นที่ที่สี่ตามหลักฟิสิกส์ ไม่ใช่ภาพจำลองการทำงานที่ผ่านการทดสอบ วิถีการเคลื่อนที่ที่วัดจริง ต้นแบบทางกายภาพ หรือผลสมรรถนะที่ผ่านการยืนยัน ภาพสื่อสารเฉพาะลำดับการทำงานที่ต้องการ ส่วนรูปทรงฮาร์ดแวร์ เวลา พฤติกรรมเซนเซอร์ และสมรรถนะยังต้องผ่านการออกแบบและตรวจสอบทางวิศวกรรม ป้ายในภาพระบุชัดเจนว่า **ภาพแนวคิด — ไม่ใช่หลักฐานการทดสอบที่ผ่านการยืนยัน**
+
+
+## ALARI — Adaptive Locomotion & Autonomous Recovery Intelligence
+
+[ข้อกำหนด ALARI สำหรับ Sentinel ภาษาไทย](docs/ALARI_SENTINEL_QUADRUPED_LOCOMOTION_RECOVERY_V0.1.th.md) · [English](docs/ALARI_SENTINEL_QUADRUPED_LOCOMOTION_RECOVERY_V0.1.md) · [ข้อกำหนด Shared AI Core](https://github.com/Pui89/PUI89-Shared-AI-Core/blob/main/docs/research/PUI89_ALARI_ADAPTIVE_LOCOMOTION_AUTONOMOUS_RECOVERY_V0.1.th.md)
+
+Branch นี้เพิ่มโมดูลประเมินการตัดสินใจแบบ fail-closed ที่ไม่ต้องติดตั้ง Dependency เพิ่มใน `src/pui89_e2e/alari.py` และ Unit Tests ใน `tests/test_alari.py` โมดูลไม่สั่งตัวขับและไม่ดำเนินการฟื้นตัวเอง ส่วน Simulation, RL, Hardware Integration และการทดสอบทางกายภาพยังไม่ได้ Implement
