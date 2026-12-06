@@ -415,4 +415,4 @@ This 4D visual is a **concept storyboard**: a product/system concept shown acros
 
 [Sentinel ALARI specification](docs/ALARI_SENTINEL_QUADRUPED_LOCOMOTION_RECOVERY_V0.1.md) · [ภาษาไทย](docs/ALARI_SENTINEL_QUADRUPED_LOCOMOTION_RECOVERY_V0.1.th.md) · [Shared AI Core research specification](https://github.com/Pui89/PUI89-Shared-AI-Core/blob/main/docs/research/PUI89_ALARI_ADAPTIVE_LOCOMOTION_AUTONOMOUS_RECOVERY_V0.1.md)
 
-The branch adds a fail-closed, dependency-free decision-assessment module at `src/pui89_e2e/alari.py` and unit tests at `tests/test_alari.py`. It does not control actuators or execute recovery. Simulation, RL, hardware integration and physical validation remain not implemented.
+The branch adds a fail-closed, dependency-free decision-assessment module at `src/pui89_e2e/alari.py` and unit tests at `tests/test_alari.py`. It does not control actuators or execute recovery. Simulation, RL, hardware integration and physical validation remain not implemented. The test file is committed; no ALARI-specific test-run result is claimed here.
