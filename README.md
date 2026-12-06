@@ -402,3 +402,10 @@ Begin with simulation and measurable load/terrain test cases, then controlled ph
 Sentinel remains a **four-legged quadruped inspection robot**. Priorities are balance under disturbances, recovery after loss of balance, obstacle negotiation, terrain adaptation, foothold selection, locomotion energy budgeting, supervised mission planning, 3D mapping and inspection anomaly evidence. The quadruped form factor is retained; Sentinel is not being changed into a morphobot or another robot architecture.
 
 Begin with simulation and measurable load/terrain test cases, then controlled physical tests only when a prototype and safe test environment exist. Define payload, mass, speed, slope, step, endurance and environmental limits from engineering analysis. Human supervision remains mandatory for hazardous inspection. Narcotics detection, X-ray screening and enforcement remain out of scope. No all-terrain capability or field reliability is claimed without evidence.
+
+
+## 4D Product Visualization — Concept Sequence
+
+![PUI89 Sentinel 4D time-sequenced concept visualization](docs/images/pui89-sentinel-4d-concept-sequence.svg)
+
+This 4D visual is a **concept storyboard**: a product/system concept shown across four ordered states (3D concept + time dimension). It is not a literal fourth spatial dimension, animated simulation, measured trajectory, physical prototype or verified performance result. The sequence communicates the intended workflow only; hardware geometry, timing, sensor behaviour and performance remain subject to engineering design and validation. **CONCEPT VISUALIZATION — NOT VALIDATED TEST EVIDENCE.**
