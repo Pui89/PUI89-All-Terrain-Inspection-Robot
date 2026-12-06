@@ -21,6 +21,14 @@
 
 **Image source & licence:** prefer [Wikimedia Commons](https://commons.wikimedia.org/) and [Pexels](https://www.pexels.com/). Record the original page, creator, asset URL, licence, attribution text, access date and any modifications. Check each file's individual licence and commercial-use/derivative conditions before reuse; a platform link alone is not proof of permission.
 
+## 3D Product Render — Required View
+
+**Status: PENDING — no approved 3D render asset is committed yet.**
+
+Render PUI89 Sentinel as a **four-legged all-terrain inspection robot dog**. Preserve the quadruped architecture; do not turn it into a morphobot or another legged form. Show plausible proportions, sensor placement and serviceable mechanical packaging without implying validated mobility.
+
+**Required views:** (1) three-quarter front hero view, (2) side view showing all four legs, and (3) sensor/protective-enclosure detail. Label *PUI89 concept / proposed design*. Do not add an image link until the render file is committed and provenance is recorded.
+
 ## What this product is
 
 PUI89 Sentinel is a **four-legged ground robot** intended for human-supervised inspection in authorised industrial, infrastructure, logistics and selected outdoor environments. Its mission is to help operators observe difficult-to-access areas and collect traceable evidence while the human operator retains authority.
