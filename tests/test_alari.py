@@ -101,6 +101,18 @@ class ALARITests(unittest.TestCase):
         with self.assertRaises(ValueError):
             evaluate_locomotion(observation(), ALARIThresholds(min_confidence=1.5))
 
+    def test_missing_foot_contact_vector_fails_safe(self):
+        result = evaluate_locomotion(observation(foot_contacts=None))
+        self.assertEqual(result.mode, LocomotionMode.SAFE_HOLD)
+
+    def test_locomotion_requires_operator_authorization(self):
+        result = evaluate_locomotion(observation(operator_authorized=False))
+        self.assertEqual(result.mode, LocomotionMode.SAFE_HOLD)
+
+    def test_wrong_observation_object_fails_safe(self):
+        self.assertEqual(evaluate_locomotion(None).mode, LocomotionMode.SAFE_HOLD)
+        self.assertEqual(evaluate_recovery(None).mode, RecoveryMode.SAFE_HOLD)
+
 
 if __name__ == "__main__":
     unittest.main()
