@@ -155,6 +155,8 @@ def evaluate_locomotion(
 ) -> LocomotionDecision:
     """Assess conditions; never issues or authorizes a locomotion command."""
     _validate_thresholds(thresholds)
+    if not isinstance(observation, ALARIObservation):
+        return LocomotionDecision(LocomotionMode.SAFE_HOLD, ("malformed observation object",), ("Hold position; request operator review.",))
     if type(observation.emergency_stop) is bool and observation.emergency_stop:
         return LocomotionDecision(LocomotionMode.STOPPED, ("emergency stop is active",), ("Maintain stopped state; require authorized inspection.",))
     if type(observation.safety_monitor_ok) is bool and not observation.safety_monitor_ok:
@@ -189,6 +191,8 @@ def evaluate_recovery(
 ) -> RecoveryDecision:
     """Assess a fall-like condition; recovery is recommendation-only."""
     _validate_thresholds(thresholds)
+    if not isinstance(observation, ALARIObservation):
+        return RecoveryDecision(RecoveryMode.SAFE_HOLD, ("malformed observation object",), ("Do not attempt recovery; request operator assessment.",), True)
     if type(observation.emergency_stop) is bool and observation.emergency_stop:
         return RecoveryDecision(RecoveryMode.STOPPED, ("emergency stop is active",), ("Maintain stopped state; require authorized inspection.",), True)
     if type(observation.safety_monitor_ok) is bool and not observation.safety_monitor_ok:
