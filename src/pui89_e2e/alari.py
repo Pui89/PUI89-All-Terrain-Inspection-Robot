@@ -133,7 +133,7 @@ def _common_faults(o: ALARIObservation, t: ALARIThresholds) -> Tuple[str, ...]:
         faults.append("observation is stale")
     if o.imu_age_s < 0 or o.imu_age_s > t.max_imu_age_s:
         faults.append("IMU data is stale or has invalid age")
-    if len(o.foot_contacts) != 4 or any(type(v) is not bool for v in o.foot_contacts):
+    if not isinstance(o.foot_contacts, tuple) or len(o.foot_contacts) != 4 or any(type(v) is not bool for v in o.foot_contacts):
         faults.append("foot-contact vector must contain exactly four booleans")
     for name, value in (
         ("terrain_confidence", o.terrain_confidence),
@@ -159,9 +159,13 @@ def evaluate_locomotion(
         return LocomotionDecision(LocomotionMode.STOPPED, ("emergency stop is active",), ("Maintain stopped state; require authorized inspection.",))
     if type(observation.safety_monitor_ok) is bool and not observation.safety_monitor_ok:
         return LocomotionDecision(LocomotionMode.STOPPED, ("independent safety monitor is not healthy",), ("Maintain stopped state; require safety review.",))
+    if not isinstance(observation, ALARIObservation):
+        return LocomotionDecision(LocomotionMode.SAFE_HOLD, ("malformed observation object",), ("Hold position; request operator review.",))
     faults = _common_faults(observation, thresholds)
     if faults:
         return LocomotionDecision(LocomotionMode.SAFE_HOLD, faults, ("Hold position; request operator review.",))
+    if not observation.operator_authorized:
+        return LocomotionDecision(LocomotionMode.SAFE_HOLD, ("operator authorization is absent",), ("Remain in safe hold; request operator authorization.",))
     if abs(observation.body_tilt_deg) > thresholds.unsafe_tilt_deg:
         return LocomotionDecision(LocomotionMode.SAFE_HOLD, ("body tilt exceeds provisional software gate",), ("Hold position; assess support and stability.",))
     if abs(observation.angular_rate_dps) > thresholds.unsafe_angular_rate_dps:
@@ -189,6 +193,8 @@ def evaluate_recovery(
         return RecoveryDecision(RecoveryMode.STOPPED, ("emergency stop is active",), ("Maintain stopped state; require authorized inspection.",), True)
     if type(observation.safety_monitor_ok) is bool and not observation.safety_monitor_ok:
         return RecoveryDecision(RecoveryMode.STOPPED, ("independent safety monitor is not healthy",), ("Maintain stopped state; require safety review.",), True)
+    if not isinstance(observation, ALARIObservation):
+        return RecoveryDecision(RecoveryMode.SAFE_HOLD, ("malformed observation object",), ("Do not attempt recovery; request operator assessment.",), True)
     faults = _common_faults(observation, thresholds)
     if faults:
         return RecoveryDecision(RecoveryMode.SAFE_HOLD, faults, ("Do not attempt recovery; request operator assessment.",), True)
