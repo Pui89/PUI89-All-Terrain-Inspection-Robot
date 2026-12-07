@@ -1,0 +1,12 @@
+{
+  "schema_version": "0.1.0",
+  "state_id": "state-synthetic-001",
+  "updated_at": "2026-12-01T10:00:00Z",
+  "evidence_refs": [
+    "obs-synthetic-001"
+  ],
+  "entities": [],
+  "unknowns": [
+    "Synthetic fixture; physical state not assessed."
+  ]
+}
