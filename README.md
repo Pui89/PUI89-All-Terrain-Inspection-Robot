@@ -19,7 +19,7 @@
 
 **Evidence caption:** label every image as *Real-world reference*, *PUI89 concept*, *simulation* or *verified test evidence*. State exactly what the image proves. Do not present third-party equipment as PUI89 equipment, or a concept render as a test result.
 
-**Image source & licence:** prefer [Wikimedia Commons](https://commons.wikimedia.org/) and [Pexels](https://www.pexels.com/). Record the original page, creator, asset URL, licence, attribution text, access date and any modifications. Check each file's individual licence and commercial-use/derivative conditions before reuse; a platform link alone is not proof of permission.
+**Image source & licence:** Image platforms are discovery sources only; neither is blanket-approved. Use an asset only after verifying its exact commercial-use, derivative-work and redistribution rights. Record the original page, creator, asset URL, licence, attribution text, access date and any modifications. Check each file's individual licence and commercial-use/derivative conditions before reuse; a platform link alone is not proof of permission.
 
 ## 3D Product Render — Required View
 
