@@ -1,0 +1,12 @@
+{
+  "schema_version": "0.1.0",
+  "proposal_id": "proposal-synthetic-001",
+  "created_at": "2026-12-01T10:00:00Z",
+  "objective": "Synthetic contract fixture; no action requested.",
+  "actions": [],
+  "authority": {
+    "mode": "advisory_only",
+    "human_approval_required": true,
+    "execution_authorized": false
+  }
+}
