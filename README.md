@@ -19,7 +19,7 @@
 
 **Evidence caption:** label every image as *Real-world reference*, *PUI89 concept*, *simulation* or *verified test evidence*. State exactly what the image proves. Do not present third-party equipment as PUI89 equipment, or a concept render as a test result.
 
-**Image source & licence:** prefer [Wikimedia Commons](https://commons.wikimedia.org/) and [Pexels](https://www.pexels.com/). Record the original page, creator, asset URL, licence, attribution text, access date and any modifications. Check each file's individual licence and commercial-use/derivative conditions before reuse; a platform link alone is not proof of permission.
+**Image source & licence:** Image platforms are discovery sources only; neither is blanket-approved. Use an asset only after verifying its exact commercial-use, derivative-work and redistribution rights. Record the original page, creator, asset URL, licence, attribution text, access date and any modifications. Check each file's individual licence and commercial-use/derivative conditions before reuse; a platform link alone is not proof of permission.
 
 ## 3D Product Render — Required View
 
@@ -409,3 +409,16 @@ Begin with simulation and measurable load/terrain test cases, then controlled ph
 ![PUI89 Sentinel 4D time-sequenced concept visualization](docs/images/pui89-sentinel-4d-concept-sequence.svg)
 
 This 4D visual is a **concept storyboard**: a product/system concept shown across four ordered states (3D concept + time dimension). It is not a literal fourth spatial dimension, animated simulation, measured trajectory, physical prototype or verified performance result. The sequence communicates the intended workflow only; hardware geometry, timing, sensor behaviour and performance remain subject to engineering design and validation. **CONCEPT VISUALIZATION — NOT VALIDATED TEST EVIDENCE.**
+
+
+## Recommended next milestone — one supervised inspection mission
+
+Before selecting hardware or expanding autonomy, choose one authorised inspection scenario (for example, visual inspection of a defined industrial asset in a controlled site).
+
+- Define operator, site permission, route, environmental limits, hazards, emergency stop/recovery and prohibited areas.
+- Specify only the sensors needed for that mission; record source/licence and commercial-use rights for all software, models and datasets.
+- Establish measurable acceptance criteria for observation coverage, timestamped evidence, localisation/telemetry availability, safe stop and operator takeover.
+- Evaluate perception in simulation and with recorded/labelled data first; separate simulation results from physical robot results.
+- Keep hazardous-atmosphere entry, rescue, security enforcement and unsupported chemical/narcotics detection outside the capability claims.
+
+**Next deliverable:** mission brief, hazard analysis, sensor requirements, evaluation protocol and failure-mode register. Physical mobility, payload, endurance and all-terrain capability remain NOT YET VERIFIED.
