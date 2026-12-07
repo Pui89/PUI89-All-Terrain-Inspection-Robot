@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "passport_id": "passport-synthetic-001",
+  "created_at": "2026-12-01T10:00:00Z",
+  "project_id": "synthetic-fixture",
+  "conclusion": {
+    "statement": "No real-world conclusion; synthetic fixture only.",
+    "status": "unknown"
+  },
+  "evidence": {
+    "supporting_refs": [],
+    "conflicting_refs": [],
+    "missing_items": [
+      "Real product evidence"
+    ],
+    "provenance_status": "unknown"
+  },
+  "uncertainty": {
+    "description": "Not assessed.",
+    "assessment_method": "none",
+    "calibration_status": "not_assessed"
+  },
+  "safety": {
+    "gate_status": "not_evaluated",
+    "risk_level": "unknown"
+  },
+  "human_review": {
+    "review_required": true,
+    "status": "not_reviewed"
+  },
+  "verification": {
+    "status": "not_tested",
+    "evidence_refs": []
+  },
+  "execution_authorized": false
+}
