@@ -1,0 +1,11 @@
+{
+  "schema_version": "0.1.0",
+  "failure_id": "failure-synthetic-001",
+  "occurred_at": "2026-12-01T10:00:00Z",
+  "system_or_component": "synthetic-fixture",
+  "severity": "low",
+  "summary": "Synthetic fixture only.",
+  "observed_result": "No real system was exercised.",
+  "evidence_refs": [],
+  "response_status": "open"
+}
