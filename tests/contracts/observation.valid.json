@@ -1,0 +1,20 @@
+{
+  "schema_version": "0.1.0",
+  "observation_id": "obs-synthetic-001",
+  "observed_at": "2026-12-01T10:00:00Z",
+  "source": {
+    "source_id": "synthetic-fixture",
+    "source_type": "simulation"
+  },
+  "modality": "text",
+  "payload": {
+    "note": "Synthetic contract fixture only; not sensor evidence."
+  },
+  "quality": {
+    "status": "usable",
+    "notes": "Synthetic schema test only."
+  },
+  "provenance": {
+    "recorded_at": "2026-12-01T10:00:00Z"
+  }
+}
