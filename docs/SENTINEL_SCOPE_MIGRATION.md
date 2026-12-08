@@ -25,7 +25,7 @@ The following terms and paths were found in the default-branch repository search
 - Former project title: “Multimodal Narcotics Screening AI”.
 - Screening-specific documents such as docs/PRODUCT_BRIEF.md (now rewritten), docs/SCREENING_PRODUCT_READINESS.md, docs/MULTIMODAL_SCREENING_ROBOT_CONCEPT.md, and older screening roadmaps.
 - Screening-oriented code namespaces and modules such as src/narcotics_platform/, tools/pui89_screening_model_adapter.py, schemas/screening_event.schema.json and examples/multimodal_screening_demo.py.
-- Older workflows, robot descriptions, demos and SVG/3D artwork whose filenames or content refer to screening/narcotics.
+- Older workflows, robot descriptions, demos and SVG/3D artwork whose filenames or content refer to screening/narcotics. The four legacy screening/simulation workflows are retired from active automation; their source code, tests, scenarios and media remain preserved for traceability only.
 - Old security and integration documents that described screening data, chemical evidence or chain-of-custody workflows.
 
 The presence of these files is not a statement that they are currently maintained, deployed, connected to hardware or part of the Sentinel baseline.

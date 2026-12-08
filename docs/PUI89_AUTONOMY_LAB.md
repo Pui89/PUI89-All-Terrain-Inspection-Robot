@@ -1,4 +1,6 @@
-# PUI89 Autonomy Lab — phased, free-first validation
+# PUI89 Autonomy Lab — historical, simulation-only utilities
+
+> **Sentinel scope warning:** the checked-in `simulation/scenarios.json` is a preserved scenario set from the former screening project. It is not a Sentinel quadruped mission profile and must not be cited as evidence of Sentinel locomotion, terrain traversal, perception performance or product validation. Its scheduled benchmark workflow has been retired. Do not run or reuse the legacy scenario set as current Sentinel validation.
 
 ## Purpose and limits
 
@@ -40,9 +42,10 @@ The mock VLA returns only symbolic proposals such as SEARCH, UNKNOWN, SAFE_HOLD,
 
 Do not connect this lab to physical actuation. Any future simulator integration should use a separately selected simulator, enforce safety gates in the simulator, and remain simulation-only until independent engineering and safety review. Passing software tests do not establish real-world reliability.
 
-## Project-specific interpretation
+## Historical scenario interpretation
 
-- Coconut Harvest AI: HARVEST_STEP_SIMULATION_ONLY does not mean the system can identify a safe cut, reach a 30 m tree, or harvest fruit physically.
-- Multimodal Narcotics Screening AI: output is triage for authorized human review, never proof of chemical identity and never authorization to accuse, search, detain, seize, or enforce.
+- The checked-in `simulation/scenarios.json` belongs to the former screening project and is preserved only for traceability.
+- It is not a Sentinel quadruped mission profile and must not be used as evidence for Sentinel mobility, terrain traversal, sensor integration, inspection performance or product validation.
+- No current PUI89 product may inherit its scenario results as product evidence without a separately approved, product-specific scenario and review.
 
-No paid API, hosted GPU, subscription, model download or package installation is required by Phase 1.
+The lab's Phase 1 utilities are standard-library and simulation-only. No paid API, hosted GPU, subscription, model download or package installation is required to inspect the source or run isolated unit tests. The former screening scenario benchmark workflow has been retired.
