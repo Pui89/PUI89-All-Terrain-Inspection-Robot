@@ -1,4 +1,6 @@
-# PUI89 Autonomy Lab — phased, free-first validation
+# PUI89 Autonomy Lab — historical, simulation-only utilities
+
+> **Sentinel scope warning:** the checked-in `simulation/scenarios.json` is a preserved scenario set from the former screening project. It is not a Sentinel quadruped mission profile and must not be cited as evidence of Sentinel locomotion, terrain traversal, perception performance or product validation. Its scheduled benchmark workflow has been retired. Do not run or reuse the legacy scenario set as current Sentinel validation.
 
 ## Purpose and limits
 
