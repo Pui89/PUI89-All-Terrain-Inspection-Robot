@@ -11,7 +11,7 @@ The following repository paths are historical screening-era artefacts. They must
 
 Historical documents: docs/CONCEALED_OBJECT_SCREENING_ROADMAP.md, docs/MULTIMODAL_SCREENING_ROBOT_CONCEPT.md, docs/PUI89_SCREENING_MODEL_ADAPTER.md, docs/REAL_SCREENING_DATASET_PLAN.md, docs/SCREENING_PRODUCT_READINESS.md, docs/SENTINEL_MOBILE_XRAY_ENGINEERING_SPEC_V0.1.md.
 
-Historical workflows: .github/workflows/narcotics-simulation-evaluation.yml, .github/workflows/pui89-screening-adapter.yml, .github/workflows/screening-regression.yml.
+Retired workflows (removed from active automation in this change): .github/workflows/narcotics-simulation-evaluation.yml, .github/workflows/pui89-screening-adapter.yml, .github/workflows/screening-regression.yml, and .github/workflows/pui89-simulation-benchmark.yml. The latter ran the preserved screening-era simulation/scenarios.json and was not a Sentinel quadruped benchmark.
 
 Historical code/schema/assets include src/narcotics_platform/, robot/ros2/narcotics_robot/, robot/urdf/screening_robot.urdf, schemas/screening_event.schema.json, tools/pui89_screening_model_adapter.py, tests/test_screening.py, tests/test_pui89_screening_model_adapter.py and screening-era examples/media.
 
