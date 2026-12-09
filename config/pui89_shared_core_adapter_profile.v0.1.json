@@ -1,0 +1,57 @@
+{
+  "profile_version": "0.1.0",
+  "status": "specification_only",
+  "product_id": "pui89_sentinel",
+  "product_name": "PUI89 Sentinel",
+  "shared_core_contract_version": "0.1.0",
+  "task_scope": "All-terrain inspection, terrain and obstacle perception, robot health, mission evidence and human-reviewed alerts.",
+  "candidate_modalities": [
+    "rgb",
+    "depth",
+    "thermal",
+    "lidar",
+    "imu",
+    "gps"
+  ],
+  "allowed_advisory_intents": [
+    "inspection_summary",
+    "terrain_risk_alert",
+    "obstacle_awareness",
+    "localization_confidence",
+    "robot_health_advisory",
+    "maintenance_advisory"
+  ],
+  "excluded_scope": [
+    "narcotics_detection",
+    "xray_screening",
+    "forensic_spectra",
+    "autonomous_navigation",
+    "gait_or_joint_commands",
+    "motor_or_actuator_commands",
+    "remote_control"
+  ],
+  "safety_boundary": {
+    "mode": "advisory_only",
+    "human_approval_required": true,
+    "execution_authorized": false,
+    "actuator_commands_allowed": false
+  },
+  "model_backend": {
+    "selected": false,
+    "model_version": null,
+    "weights_downloaded": false,
+    "training_authorized": false
+  },
+  "integration_status": "not_verified",
+  "verification_requirements": [
+    "schema-conformant positive and negative fixtures",
+    "reproducible CPU contract tests",
+    "product-specific safety regression tests",
+    "commercial-use and origin review for every model, dataset and dependency"
+  ],
+  "limitations": [
+    "No model inference is implemented by this profile.",
+    "No sensor, hardware, vehicle, robot or actuator access is permitted.",
+    "No real-world validation, certification or product-readiness claim is made."
+  ]
+}
