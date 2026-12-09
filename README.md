@@ -433,3 +433,20 @@ Before selecting hardware or expanding autonomy, choose one authorised inspectio
 ## Wave 37 — First-party real-media capture
 
 - [P05/P06 first-party capture plan](docs/PUI89_WAVE37_FIRST_PARTY_CAPTURE_P05_06.md)
+
+
+## Preliminary global product dimensions — design targets only
+
+- **Standing envelope:** 850–1,000 L × 450–550 W × 550–700 H mm (sensor mast and gait extremes to be specified separately).
+- **Complete mass target:** 18–22 kg, including battery, sensors, compute and protective covers.
+- **Ground-clearance study:** 120–180 mm; **payload study:** 2–4 kg, subject to joint, thermal, stability and endurance analysis.
+
+The sizing balances industrial access, outdoor mobility, serviceability and a stable inspection payload. These are not measured prototype dimensions or guaranteed all-terrain limits. Mission-specific slopes, steps, foot geometry, water exposure and endurance require separate validation.
+
+## Preliminary global product dimensions — design targets only
+
+- **Standing envelope:** 850–1,000 L × 450–550 W × 550–700 H mm (sensor mast and gait extremes to be specified separately).
+- **Complete mass target:** 18–22 kg, including battery, sensors, compute and protective covers.
+- **Ground-clearance study:** 120–180 mm; **payload study:** 2–4 kg, subject to joint, thermal, stability and endurance analysis.
+
+The sizing balances industrial access, outdoor mobility, serviceability and a stable inspection payload. These are not measured prototype dimensions or guaranteed all-terrain limits. Mission-specific slopes, steps, foot geometry, water exposure and endurance require separate validation.

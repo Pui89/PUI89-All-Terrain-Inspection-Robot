@@ -13,7 +13,10 @@ Human-supervised four-legged quadruped for exploration, situational awareness an
 
 ## 2. Product envelope and dimensions
 
-Preliminary complete-robot mass target 18–22 kg, including battery, baseline sensors, onboard compute and protective covers; not measured. Dimensions, stance, leg reach, joint arrangement, payload, speed, slope, step height and endurance remain TBD. Use the existing geometry and mass-budget frameworks as governing references.
+**Preliminary external envelope:** length 850–1,000 mm × body width 450–550 mm × height 550–700 mm in a neutral standing configuration (sensor mast and gait-dependent extremes to be dimensioned separately). **Complete mass target:** retain the existing 18–22 kg target including battery, baseline sensors, compute and covers. **Ground clearance study:** 120–180 mm; **useful payload study:** 2–4 kg, subject to centre-of-gravity, joint torque, thermal and endurance budgets. These are preliminary targets, not measured values.
+
+**Sizing rationale:** preserve a compact quadruped footprint for industrial corridors and outdoor inspection while providing larger foot contact options, protected joints, replaceable wear parts and a stable payload mounting zone. The robot is human-supervised; no universal terrain, stair, slope, water-crossing or hazardous-atmosphere capability is implied. Define transport case dimensions separately.
+
 
 All released drawings shall use SI units (mm, kg, N, N·m, °C) and identify datums, tolerances, revision, material, finish, drawing scale and inspection method. Dimension values must be derived from approved requirements, CAD, human-factors data, structural analysis and verification—not copied from concept images.
 
