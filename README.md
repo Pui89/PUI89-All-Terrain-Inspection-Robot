@@ -460,3 +460,16 @@ All preliminary labels and assessments must be generated automatically using tas
 Zero human labeling does not waive commercial AI-training rights, provenance, privacy, security, PUI89 origin/control, safety or independent-evaluation gates. If no independent reference exists, report NOT_EVALUABLE rather than inventing metrics.
 
 **Status:** Founder-approved requirement. This README update does not claim that all automatic pipelines are implemented, trained, tested or validated.
+
+
+## PUI89 AI & Automation Philosophy
+
+**Make Work Easier. Reduce Human Labor. Improve Productivity and Safety.**
+
+This product is designed to automate repetitive, physically demanding and hazardous work where reliable automation is feasible. It should reduce manual workload, improve convenience and productivity, and support safer operations. Measure outcomes against a baseline: labor-hours, task time, error rate, safety events, uptime, energy and lifecycle cost.
+
+People remain in control of critical safety-sensitive decisions. The system must show uncertainty, abstain or stop safely when evidence is insufficient.
+
+**ZERO HUMAN LABELING:** no manual image/video annotation across PUI89's six products × 12 research topics. Machine-generated labels require provenance and are not independent ground truth. Preserve rights, privacy, security and independent-evaluation gates.
+
+This is a design requirement, not proof that all capabilities are implemented, trained, tested or validated.
