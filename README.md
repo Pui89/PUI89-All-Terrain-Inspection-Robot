@@ -374,7 +374,7 @@ Sentinel must be understandable to engineers and operators, straightforward to m
 
 The two candidate studies for Sentinel are maintained in the central PUI89-Research register. Sentinel remains a four-legged inspection robot; narcotics/X-ray screening is excluded. These are proposed topics, not confirmed novelty or completed experiments.
 
-1. **S01 — Multimodal Terrain-State Estimation and Slip-Aware Locomotion for a Quadruped Inspection Robot**
+1. **S01 — Automatic Terrain Perception and Uncertainty-Aware Traversability Assessment for Quadruped Inspection Robots**
 2. **S02 — Balance-Loss Prediction and Recovery-State Assessment for Safe Quadruped Inspection**
 
 - [Canonical 12-topic Q1 portfolio and lecturer collaboration framework](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_12_TOPIC_Q1_RESEARCH_AND_COLLABORATION_FRAMEWORK_2026-12-05.md)
