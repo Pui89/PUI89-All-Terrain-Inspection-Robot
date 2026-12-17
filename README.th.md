@@ -4,7 +4,7 @@
 
 [English](README.md) · [ภาษาไทย](README.th.md) · [เว็บไซต์ภาษาอังกฤษ](https://pui89.github.io/sentinel.html) · [เว็บไซต์ภาษาไทย](https://pui89.github.io/sentinel-th.html) · [PUI89 Portfolio](https://pui89.github.io/)
 
-![แนวคิดหุ่นยนต์ PUI89 Sentinel แบบสี่ขา](docs/images/pui89-sentinel-quadruped-inspection-v3.svg)
+![แนวคิดหุ่นยนต์ PUI89 Sentinel แบบสี่ขา](https://pui89.github.io/assets/images/pui89-sentinel-quadruped-inspection-v3.svg)
 
 *ภาพแนวคิดเท่านั้น ไม่ใช่หลักฐานว่ามีการสร้าง ติดตั้ง ทดสอบ หรือรับรองหุ่นยนต์แล้ว*
 
