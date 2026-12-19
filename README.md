@@ -450,3 +450,7 @@ The sizing balances industrial access, outdoor mobility, serviceability and a st
 - **Ground-clearance study:** 120–180 mm; **payload study:** 2–4 kg, subject to joint, thermal, stability and endurance analysis.
 
 The sizing balances industrial access, outdoor mobility, serviceability and a stable inspection payload. These are not measured prototype dimensions or guaranteed all-terrain limits. Mission-specific slopes, steps, foot geometry, water exposure and endurance require separate validation.
+
+## Natural Rubber × AI & Robotics Integration
+
+- [Natural Rubber Integration — PUI89 Sentinel](docs/materials/PUI89_NATURAL_RUBBER_INTEGRATION_SENTINEL_20261219.md) — proposed material applications, existing research-topic mapping, physical/AI interfaces, test metrics, evidence gates and validation boundaries. **DOCUMENTED / PROPOSED; no material tests or product validation are claimed.**
