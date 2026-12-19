@@ -1,37 +1,47 @@
-# Security Policy
+# PUI89 Sentinel — Security Policy
 
-## Scope
+**Status:** DOCUMENTED baseline; implementation and verification must be evidenced separately.  
+**Applies to:** software, AI models, data, APIs, sensors, firmware, hardware interfaces, development tools and operational processes in this repository.
 
-This policy covers the PUI89 Sentinel All-Terrain Inspection Robot Dog repository, its software, documentation, simulation assets, evidence-processing workflows and any future hardware integration. Sentinel is a quadruped inspection concept; no physical prototype, sensor integration or field performance is claimed.
+## Security objectives
+- Confidentiality, integrity, availability, privacy and physical safety.
+- Least privilege, authenticated identity, minimized attack surface and secure updates.
+- Fail-safe behavior under uncertain, missing, stale, corrupted or unauthenticated inputs.
+- Traceable security decisions and honest evidence status.
 
-Historical screening-related code, workflows and documentation may remain in repository history or in clearly identified legacy areas. They are not part of Sentinel's current product scope. See [Sentinel scope migration and legacy artifact register](docs/SENTINEL_SCOPE_MIGRATION.md).
+## Product/repository-specific requirements
+Authenticate robot, sensors and teleoperation; freshness-check command streams; isolate perception from locomotion; secure firmware, calibration and diagnostics; retain local emergency stop and safe behavior on network/sensor failure; no AI output bypasses motion limits.
 
-## Reporting a vulnerability
+## Mandatory controls
+1. Maintain an asset, interface, data-flow and trust-boundary inventory.
+2. Threat-model remote/local access, credential compromise, malicious inputs, supply-chain compromise, denial of service, privacy leakage and physical consequences.
+3. Require authentication for privileged and remote operations; use least privilege and remove default/shared credentials.
+4. Verify integrity of code, firmware, model weights, configurations, calibration files and data manifests.
+5. Use signed updates and secure recovery where supported; prevent unauthorized downgrade/replay.
+6. Segment safety-critical control from user, guest, diagnostic and cloud-facing networks.
+7. Keep secrets out of source, logs, public issues and build artifacts; define key rotation/revocation.
+8. Maintain an SBOM and review dependency vulnerabilities, provenance and licenses.
+9. Validate and bound all external inputs; test malformed, oversized, stale, replayed, spoofed and contradictory data.
+10. Log security-relevant events without secrets or unnecessary personal data.
+11. Define privacy purpose, minimization, retention, access and deletion.
+12. Define incident response, patching, recovery and vulnerability disclosure.
+13. AI outputs must not replace independent safety interlocks or authorize unsafe physical actions.
+14. Loss of network, sensor trust, model integrity or authorization must lead to a defined safe/degraded state.
 
-Please do not publish exploit details, credentials, personal data, or a working attack in a public issue. Use GitHub's private vulnerability reporting feature if enabled. Otherwise, contact the maintainer through the GitHub profile and share only the minimum information needed to reproduce the issue safely. Do not include real secrets or sensitive case records in reports.
+## Verification and release gate
+Record the exact commit/build, component versions, procedure, environment, expected/actual results, logs and limitations. Use the evidence states DOCUMENTED → IMPLEMENTED → TESTED → VALIDATED. Missing evidence is NOT YET VERIFIED / UNKNOWN, never PASS. A release must not claim security readiness while critical findings remain unresolved.
 
-## Safety, privacy, and security boundaries
+## Cost and operational constraints
+Prefer local/offline and zero-cost checks. Do not introduce paid cloud, paid scanners, GitHub Actions usage, deployment or external data transfer without explicit approval. Never commit credentials, private sensor media or personal data.
 
-- Treat images, documents, metadata, model files, robot telemetry and external evidence as untrusted inputs; validate file types, sizes and parsing boundaries.
-- Never commit passwords, API keys, tokens, private keys, identifiable personal data or non-public inspection records.
-- Preserve provenance, timestamps, uncertainty and missing-data states. Do not present a model estimate as a verified physical condition.
-- Do not connect an AI proposal directly to an actuator or safety-critical action. Keep independent interlocks, emergency stop and human approval.
-- Do not claim RGB, depth or LiDAR can certify breathable air or detect every hazardous gas. Use suitable calibrated instruments and site procedures where required by the risk assessment.
-- Use least privilege, reviewed changes, dependency updates and tested offline backups.
-- Restrict access to sensitive data and retain only what is necessary and authorised.
+## Incident handling
+Check the vendor's official advisory and exact affected-version matrix. Prioritize actively exploited exposed assets; isolate exposure where safe; preserve evidence; patch using supported guidance; rotate secrets if compromise is suspected; verify remediation. A patch does not prove that prior compromise did not occur.
 
-## Incident response
+## References
+- NISTIR 8259A — IoT Device Cybersecurity Capability Core Baseline.
+- NIST SP 800-193 — Platform Firmware Resiliency Guidelines.
+- NIST SP 800-218 — Secure Software Development Framework.
+- CISA Secure by Design guidance.
+- OWASP ASVS / IoT Security Guidance, as applicable.
 
-1. Suspend affected processing and prevent further disclosure of sensitive records.
-2. Isolate affected devices, revoke compromised tokens/sessions, and rotate credentials from a clean device.
-3. Preserve relevant logs and commit/run identifiers while protecting personal data.
-4. Restore from a known-good version; inspect dependencies, model provenance and workflow changes.
-5. Require human review of integrity, privacy and safety controls before resuming use.
-
-## Disclosure
-
-Please allow the maintainer reasonable time to investigate and prepare a fix before sharing technical details publicly.
-
-## Automated security verification
-
-Security checks may run through the repository's GitHub Actions workflows when relevant source, dependency, workflow or security-policy files change. Depending on workflow configuration, checks may include secret-pattern detection, dependency vulnerability auditing, static analysis and CodeQL. A configured check is not evidence of a clean result: verify the latest workflow run and retain its logs before marking a control as passed. No AI model or robot command is authorised by a successful software scan. Review current GitHub Actions usage limits before enabling additional workflows or services.
+This policy is a requirements document, not evidence of implementation, testing, certification or production deployment.
