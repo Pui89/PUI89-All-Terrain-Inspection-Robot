@@ -132,7 +132,7 @@ A foundation model must not directly command joint torques or motor drivers. It 
 
 Before any simulator, plugin, model, dataset, image, robot asset or dependency is adopted, record exact source URL/repository, publisher, version/commit, SPDX or full license text, commercial-use permission, redistribution/derivative conditions, attribution, model-weight license, dataset consent/rights where applicable, country of origin/manufacture, controlling entity, offline/CPU requirements and known telemetry/network behaviour.
 
-**Decision rule:** UNKNOWN = NOT APPROVED. Research-only, non-commercial, personal-use, unclear, paid, China-origin or China-controlled resources are excluded under the PUI89 constraints. A permissive license does not by itself prove non-China origin or acceptable data provenance.
+**Decision rule (updated 2026-12-20):** UNKNOWN = NOT APPROVED for restricted technology classes. China-origin or China-controlled images, videos and raw datasets are not automatically excluded; each exact file/subset must pass lawful-access, commercial-use, AI-training, privacy, provenance, quality and Founder-approval gates. China-origin or China-controlled hardware, components, sensors, robotics, compute/infrastructure, AI models/weights, cloud and platform dependencies remain excluded; unknown origin/control for these classes is HOLD. Research-only, non-commercial, personal-use, unclear or paid resources remain excluded unless the exact rights and zero-cost requirements are independently satisfied. A permissive licence does not by itself prove rights, origin or acceptable data provenance.
 
 ## 6. Recommended execution order
 
