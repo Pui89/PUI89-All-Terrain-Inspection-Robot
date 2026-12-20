@@ -1,37 +1,33 @@
-# Security Policy
+# PUI89 Sentinel — Security Policy
 
-## Scope
+**Status:** DOCUMENTED baseline; implementation and verification must be evidenced separately.
 
-This policy covers the PUI89 Sentinel All-Terrain Inspection Robot Dog repository, its software, documentation, simulation assets, evidence-processing workflows and any future hardware integration. Sentinel is a quadruped inspection concept; no physical prototype, sensor integration or field performance is claimed.
+## Specific security focus
+Authenticate robot, sensors and teleoperation; freshness-check commands; isolate perception from locomotion; secure firmware/calibration/diagnostics; retain local emergency stop and safe network-loss behavior.
 
-Historical screening-related code, workflows and documentation may remain in repository history or in clearly identified legacy areas. They are not part of Sentinel's current product scope. See [Sentinel scope migration and legacy artifact register](docs/SENTINEL_SCOPE_MIGRATION.md).
+## Mandatory controls
+1. Inventory assets, interfaces, data flows and trust boundaries; maintain a threat model.
+2. Require authenticated privileged access, least privilege and unique credentials.
+3. Verify integrity of code, firmware, model weights, configurations, calibration and data manifests.
+4. Use signed updates and secure recovery where supported; prevent unauthorized downgrade/replay.
+5. Segment safety-critical control from user, guest, diagnostic and cloud-facing networks.
+6. Keep secrets out of source, logs and build artifacts; define rotation/revocation.
+7. Maintain an SBOM and review dependency vulnerabilities, provenance and licenses.
+8. Validate and bound untrusted inputs; test malformed, oversized, stale, replayed, spoofed and contradictory data.
+9. Log security events without secrets or unnecessary personal data; define privacy retention/deletion.
+10. Define incident response, patching, recovery and vulnerability disclosure.
+11. AI outputs do not replace independent safety interlocks or authorize unsafe physical actions.
+12. Loss of network, sensor trust, model integrity or authorization must lead to a defined safe/degraded state.
 
-## Reporting a vulnerability
+## Evidence and release gate
+Record commit/build, versions, test procedure, environment, expected/actual results, logs and limitations. Use DOCUMENTED → IMPLEMENTED → TESTED → VALIDATED. Missing evidence is NOT YET VERIFIED / UNKNOWN, never PASS.
 
-Please do not publish exploit details, credentials, personal data, or a working attack in a public issue. Use GitHub's private vulnerability reporting feature if enabled. Otherwise, contact the maintainer through the GitHub profile and share only the minimum information needed to reproduce the issue safely. Do not include real secrets or sensitive case records in reports.
+## Zero-cost constraint
+Prefer local/offline checks. Do not introduce paid services, GitHub Actions usage, deployment or external data transfer without explicit approval. Never commit credentials, private media or personal data.
 
-## Safety, privacy, and security boundaries
+## References
+NISTIR 8259A; NIST SP 800-193; NIST SP 800-218; CISA Secure by Design; OWASP ASVS/IoT Security Guidance. This policy is not evidence of implementation, testing, certification or production deployment.
 
-- Treat images, documents, metadata, model files, robot telemetry and external evidence as untrusted inputs; validate file types, sizes and parsing boundaries.
-- Never commit passwords, API keys, tokens, private keys, identifiable personal data or non-public inspection records.
-- Preserve provenance, timestamps, uncertainty and missing-data states. Do not present a model estimate as a verified physical condition.
-- Do not connect an AI proposal directly to an actuator or safety-critical action. Keep independent interlocks, emergency stop and human approval.
-- Do not claim RGB, depth or LiDAR can certify breathable air or detect every hazardous gas. Use suitable calibrated instruments and site procedures where required by the risk assessment.
-- Use least privilege, reviewed changes, dependency updates and tested offline backups.
-- Restrict access to sensitive data and retain only what is necessary and authorised.
+## Post-Patch Compromise Assessment
 
-## Incident response
-
-1. Suspend affected processing and prevent further disclosure of sensitive records.
-2. Isolate affected devices, revoke compromised tokens/sessions, and rotate credentials from a clean device.
-3. Preserve relevant logs and commit/run identifiers while protecting personal data.
-4. Restore from a known-good version; inspect dependencies, model provenance and workflow changes.
-5. Require human review of integrity, privacy and safety controls before resuming use.
-
-## Disclosure
-
-Please allow the maintainer reasonable time to investigate and prepare a fix before sharing technical details publicly.
-
-## Automated security verification
-
-Security checks may run through the repository's GitHub Actions workflows when relevant source, dependency, workflow or security-policy files change. Depending on workflow configuration, checks may include secret-pattern detection, dependency vulnerability auditing, static analysis and CodeQL. A configured check is not evidence of a clean result: verify the latest workflow run and retain its logs before marking a control as passed. No AI model or robot command is authorised by a successful software scan. Review current GitHub Actions usage limits before enabling additional workflows or services.
+[Post-Patch Compromise Assessment & Persistence Recovery](POST_PATCH_COMPROMISE_ASSESSMENT.md) is the required recovery companion: patching must be followed by privileged-identity review, persistence hunting, secret exposure assessment, downstream review, integrity restoration and evidence-based closure. A patch alone is not proof of recovery.

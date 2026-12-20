@@ -454,3 +454,12 @@ The sizing balances industrial access, outdoor mobility, serviceability and a st
 ## Natural Rubber × AI & Robotics Integration
 
 - [Natural Rubber Integration — PUI89 Sentinel](docs/materials/PUI89_NATURAL_RUBBER_INTEGRATION_SENTINEL_20261219.md) — proposed material applications, existing research-topic mapping, physical/AI interfaces, test metrics, evidence gates and validation boundaries. **DOCUMENTED / PROPOSED; no material tests or product validation are claimed.**
+
+
+## Cybersecurity and Secure-by-Design
+
+- [Repository security policy](SECURITY.md) — product-specific cybersecurity requirements, evidence gates, zero-cost constraints and incident-response baseline.
+
+## Post-Patch Compromise Recovery
+
+[Post-Patch Compromise Assessment & Persistence Recovery](POST_PATCH_COMPROMISE_ASSESSMENT.md) — privileged-identity review, persistence hunting, secret rotation, downstream investigation, integrity restoration and evidence-based recovery. Documentation baseline; operational verification is separate.
