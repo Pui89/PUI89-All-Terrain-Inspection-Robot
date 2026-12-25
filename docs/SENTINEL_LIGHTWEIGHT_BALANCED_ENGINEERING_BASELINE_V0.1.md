@@ -72,7 +72,7 @@ Passing one gate does not imply passing later gates. Simulation is not physical 
 
 ## 7. Decision record
 
-The user approved the lightweight-to-balanced inspection and exploration direction and the **18–22 kg preliminary complete-robot target** on 2026-11-21. This is a design-study baseline only. Detailed dimensions, payload, actuator architecture, battery, runtime, cost and operating envelope remain open engineering decisions.
+The user approved the lightweight-to-balanced inspection and exploration direction and an **18–22 kg preliminary complete-robot target** on 2026-11-21. **Historical record only — superseded on 2026-12-26** by the current 25–35 kg empty-robot target, 5–8 kg carried payload and ≤43 kg maximum operating-mass design envelope. No prototype mass or rated payload is claimed.
 
 ## 8. Relationship to existing requirements
 
