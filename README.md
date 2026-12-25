@@ -1,5 +1,10 @@
 # PUI89 Sentinel — All-Terrain Inspection Robot Dog
 
+## 360° Engineering — Seven Mandatory Gates
+
+Product-specific engineering workflow covering component/datasheet verification, origin and usage rights, circuit/PCB, CAD, firmware, simulation/testing and physical validation: [Open implementation record](docs/engineering/PUI89_SENTINEL_360_ENGINEERING_IMPLEMENTATION_20261226.md). **DOCUMENTED; gate evidence and physical implementation remain NOT YET VERIFIED.**
+
+
 
 **Engineering standard:** [PUI89 AI-First Engineering Adoption Profile](docs/PUI89_AI_FIRST_ENGINEERING_ADOPTION_V1_2026-12-20.md)
 [English](README.md) · [ภาษาไทย](README.th.md)
@@ -9,7 +14,7 @@
 
 [English project page](https://pui89.github.io/sentinel.html) · [ภาษาไทย](https://pui89.github.io/sentinel-th.html) · [PUI89 portfolio](https://pui89.github.io/)
 
-![PUI89 Sentinel quadruped inspection robot concept](https://pui89.github.io/assets/images/pui89-sentinel-quadruped-inspection-v3.svg)
+![PUI89 Sentinel quadruped inspection robot concept](docs/images/pui89-sentinel-quadruped-inspection-v3.svg)
 
 *Concept illustration only. It is not evidence of a built, integrated, tested or validated robot.*
 
