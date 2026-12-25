@@ -12,7 +12,7 @@
 - **Payload:** 5–8 kg carried payload target
 - **Gross / maximum:** ≤43 kg maximum operating-mass design envelope
 
-Payload means carried inspection equipment/load, not a claim about terrain capability. The 43 kg ceiling is the upper combined design envelope, not a validated rating. These are planning values only, not final CAD, verified BOM mass, certified ratings or test results. See the [controlled six-product baseline](https://github.com/Pui89/Pui89.github.io/blob/feat/shared-six-product-dimension-mass-baseline-20261226/docs/PUI89_SIX_PRODUCT_PRELIMINARY_DIMENSION_MASS_BASELINE_2026-12-26.md) for shared definitions and verification gates.
+Payload means carried inspection equipment/load, not a claim about terrain capability. The 43 kg ceiling is the upper combined design envelope, not a validated rating. These are planning values only, not final CAD, verified BOM mass, certified ratings or test results. See the [controlled six-product baseline](https://github.com/Pui89/Pui89.github.io/blob/main/docs/PUI89_SIX_PRODUCT_PRELIMINARY_DIMENSION_MASS_BASELINE_2026-12-26.md) for shared definitions and verification gates.
 
 
 
