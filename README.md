@@ -9,7 +9,7 @@
 
 [English project page](https://pui89.github.io/sentinel.html) · [ภาษาไทย](https://pui89.github.io/sentinel-th.html) · [PUI89 portfolio](https://pui89.github.io/)
 
-![PUI89 Sentinel quadruped inspection robot concept](https://pui89.github.io/assets/images/pui89-sentinel-quadruped-inspection-v3.svg)
+![PUI89 Sentinel quadruped inspection robot concept](docs/images/pui89-sentinel-quadruped-inspection-v3.svg)
 
 *Concept illustration only. It is not evidence of a built, integrated, tested or validated robot.*
 
@@ -469,3 +469,10 @@ The sizing balances industrial access, outdoor mobility, serviceability and a st
 ## Manufacturing partner and supply-chain eligibility
 
 All manufacturing partners, suppliers, components, materials, equipment, and production inputs for this product must comply with the [PUI89 Non-Chinese Ownership & China-Free Supply Chain Policy](https://github.com/Pui89/PUI89-MOS/blob/main/docs/PUI89_NON_CHINESE_OWNERSHIP_AND_CHINA_FREE_SUPPLY_CHAIN_POLICY_V1_2026-12-25.md). Thai and non-Chinese foreign ownership are permitted subject to due diligence. Chinese direct/indirect ownership or control, Chinese-company joint ventures or strategic/manufacturing partnerships, and China-origin inputs are prohibited. Every supplier and BOM line requires origin and ownership evidence; missing evidence is **HOLD / NOT VERIFIED**, not approval. This policy does not imply that any supplier has already passed screening.
+
+## Portfolio governance — 25 December 2026
+
+This repository supports one of exactly six active PUI89 product programmes. PUI89 maintains twelve separate supporting research topics; research topics are not products. **PUI89 Shared AI Core is common infrastructure, not a seventh product.** The initiative remains founder-led and unregistered; no manufacturing, certification, commercial availability or physical validation is implied. Use evidence-linked states and do not elevate a claim without its supporting artifact.
+
+- [PUI89 Portfolio, Engineering & Evidence Baseline](https://github.com/Pui89/Pui89/blob/main/docs/PUI89_PORTFOLIO_ENGINEERING_EVIDENCE_BASELINE_20261225.md)
+- [Canonical 12-Topic Research Registry](https://github.com/Pui89/PUI89-Research/blob/main/docs/q1-publication/PUI89_CANONICAL_12_TOPIC_REGISTRY_20261219.md)
