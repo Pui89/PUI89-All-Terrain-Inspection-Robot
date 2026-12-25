@@ -3,14 +3,14 @@
 **Status:** Preliminary calculation framework; no hardware selected  
 **Date:** 2026-11-21  
 **Applies to:** Human-supervised four-legged quadruped  
-**Baseline mass direction:** 18–22 kg complete robot, preliminary engineering target only  
+**Baseline mass direction:** 25–35 kg empty robot; 5–8 kg carried payload; ≤43 kg maximum operating-mass design envelope — preliminary engineering targets only.
 **Procurement / fabrication / deployment:** Not authorised
 
 ## 1. Purpose and decision boundary
 
 This document defines a traceable method to turn a selected Sentinel inspection mission into a subsystem mass budget, joint-load model, actuator requirements, electrical power estimate and battery-energy estimate.
 
-It does **not** select motors, gearboxes, batteries, sensors, suppliers or materials. It does not claim that the 18–22 kg target has been achieved. Numerical sizing cannot be responsibly frozen until the mission, geometry, gait, payload, operating envelope and safety factors are defined.
+It does **not** select motors, gearboxes, batteries, sensors, suppliers or materials. It does not claim that the 25–35 kg empty-mass target or 5–8 kg payload has been achieved. Numerical sizing cannot be responsibly frozen until the mission, geometry, gait, payload, operating envelope and safety factors are defined.
 
 Sentinel remains a four-legged quadruped. It is distinct from the four-wheel PUI89 AI NOMAD.
 
@@ -31,7 +31,7 @@ Unknown inputs must remain variables or explicit TBD entries. Do not replace mis
 
 ## 3. Complete-robot mass budget
 
-The approved preliminary target is **18–22 kg for the complete baseline robot**. Count the following in the total:
+The current preliminary target is **25–35 kg for the empty baseline robot**, with **5–8 kg carried mission payload** and a **≤43 kg maximum operating-mass design envelope**. Count all installed baseline equipment in empty mass:
 
 | Subsystem | Included items | Planned mass (kg) | Evidence / owner |
 |---|---|---:|---|
@@ -46,14 +46,14 @@ The approved preliminary target is **18–22 kg for the complete baseline robot*
 | Mission payload | Mission-specific sensors, illumination or instruments | Separate TBD | Mission approval |
 | Covers and ingress protection | External covers, seals, guards and service panels | TBD | CAD + environmental test |
 | Cables and connectors | Internal harnesses, connectors, strain relief | TBD | Harness estimate |
-| **Complete baseline total** | Sum of all baseline rows; identify mission payload treatment explicitly | **Target 18–22** | Reviewed mass roll-up |
+| Complete empty baseline total | Sum of all baseline rows; excludes mission payload, which is listed separately | **Target 25–35 kg** | Reviewed mass roll-up |
 
 Rules:
 - Do not double-count items included in a supplier assembly mass.
 - Record estimated, datasheet, CAD-derived and measured masses separately.
 - Add a mass contingency only after uncertainty is quantified; show it as a separate line, not hidden inside component estimates.
 - Track payload separately until its inclusion in the formal configuration is approved.
-- Reconcile the mass roll-up against the 18–22 kg target at each design review. If the target is infeasible, document the trade-off and seek a revised approval; do not silently weaken safety margins.
+- Reconcile the empty-mass roll-up against the 25–35 kg target and loaded configuration against the ≤43 kg design envelope at each design review. If infeasible, document the trade-off; do not weaken safety margins.
 
 ## 4. Joint-load and torque calculation method
 
@@ -204,7 +204,7 @@ A spreadsheet or script used for this process must expose assumptions, units, eq
 | Gate | Evidence required to pass |
 |---|---|
 | M1 — Mission inputs | Approved representative mission, environment, operating envelope and measurable acceptance criteria |
-| M2 — Mass roll-up | Traceable subsystem estimates, payload definition, uncertainty and total against 18–22 kg |
+| M2 — Mass roll-up | Traceable subsystem estimates, payload definition, uncertainty; empty mass 25–35 kg and loaded envelope ≤43 kg |
 | M3 — Kinematics and load cases | Robot geometry, gait assumptions, contact cases and reproducible inverse-dynamics results |
 | M4 — Actuator shortlist | Exact datasheets, verified torque-speed/thermal limits, provenance and interface compatibility |
 | M5 — Power and battery | Time-based load profile, peak-current analysis, battery/BMS protection and reserve rationale |
@@ -224,4 +224,4 @@ A gate is not passed by completing a document alone; evidence must be reviewed a
 
 ## 10. Current decision record
 
-The 18–22 kg complete-robot target remains a preliminary engineering study target. Mission, dimensions, joint count, gait, payload, actuator architecture, battery chemistry/capacity, runtime, cost and supplier shortlist remain **TBD**. The next technical decision is to approve one representative supervised inspection mission and its measurable operating envelope. Only then should numerical torque and battery calculations be populated.
+The 25–35 kg empty-robot target, 5–8 kg payload and ≤43 kg maximum operating-mass envelope remain preliminary. Mission, dimensions, joint count, gait, actuator architecture, battery chemistry/capacity, runtime, cost and supplier shortlist remain **TBD**. The next technical decision is to approve one representative supervised inspection mission and its measurable operating envelope.
