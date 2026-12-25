@@ -4,6 +4,17 @@
 **Engineering standard:** [PUI89 AI-First Engineering Adoption Profile](docs/PUI89_AI_FIRST_ENGINEERING_ADOPTION_V1_2026-12-20.md)
 [English](README.md) · [ภาษาไทย](README.th.md)
 
+## Preliminary dimensions & mass targets — 2026-12-26
+
+**Status: PROPOSED / NOT ENGINEERING-VALIDATED.**
+- **External envelope:** 950 × 500 × 625 mm (L × W × H)
+- **Empty / ready mass:** 25–35 kg empty robot target
+- **Payload:** 5–8 kg carried payload target
+- **Gross / maximum:** ≤43 kg maximum operating-mass design envelope
+
+Payload means carried inspection equipment/load, not a claim about terrain capability. The 43 kg ceiling is the upper combined design envelope, not a validated rating. These are planning values only, not final CAD, verified BOM mass, certified ratings or test results. See the [controlled six-product baseline](https://github.com/Pui89/Pui89.github.io/blob/feat/shared-six-product-dimension-mass-baseline-20261226/docs/PUI89_SIX_PRODUCT_PRELIMINARY_DIMENSION_MASS_BASELINE_2026-12-26.md) for shared definitions and verification gates.
+
+
 
 **A supervised four-legged quadruped for exploration, situational awareness and inspection evidence capture.**
 
