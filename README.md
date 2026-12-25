@@ -14,7 +14,7 @@ Product-specific engineering workflow covering component/datasheet verification,
 
 [English project page](https://pui89.github.io/sentinel.html) · [ภาษาไทย](https://pui89.github.io/sentinel-th.html) · [PUI89 portfolio](https://pui89.github.io/)
 
-![PUI89 Sentinel quadruped inspection robot concept](https://pui89.github.io/assets/images/pui89-sentinel-quadruped-inspection-v3.svg)
+![PUI89 Sentinel quadruped inspection robot concept](docs/images/pui89-sentinel-quadruped-inspection-v3.svg)
 
 *Concept illustration only. It is not evidence of a built, integrated, tested or validated robot.*
 
