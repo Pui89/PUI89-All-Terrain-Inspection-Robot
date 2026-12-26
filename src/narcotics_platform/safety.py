@@ -18,6 +18,8 @@ class NavigationState:
     obstacle_distance_m: float
     human_in_exclusion_zone: bool = False
     emergency_stop: bool = False
+    safety_sensors_healthy: bool = False
+    operator_link_healthy: bool = False
 
 
 class SafetyGate:
@@ -49,11 +51,17 @@ class SafetyGate:
         """Return False for malformed, non-finite, or unsafe navigation state."""
         if not isinstance(state, NavigationState):
             return False
-        if not isinstance(state.emergency_stop, bool):
-            return False
-        if not isinstance(state.human_in_exclusion_zone, bool):
+        flags = (
+            state.emergency_stop,
+            state.human_in_exclusion_zone,
+            state.safety_sensors_healthy,
+            state.operator_link_healthy,
+        )
+        if any(type(flag) is not bool for flag in flags):
             return False
         if state.emergency_stop or state.human_in_exclusion_zone:
+            return False
+        if not state.safety_sensors_healthy or not state.operator_link_healthy:
             return False
 
         confidence = state.localization_confidence

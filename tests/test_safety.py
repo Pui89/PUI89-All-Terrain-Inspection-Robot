@@ -8,7 +8,7 @@ from narcotics_platform.safety import NavigationState, SafetyGate
 
 
 def test_safe_motion():
-    assert SafetyGate().allow_motion(NavigationState(0.95, 2.0))
+    assert SafetyGate().allow_motion(NavigationState(0.95, 2.0, safety_sensors_healthy=True, operator_link_healthy=True))
 
 
 def test_low_localization_blocks():
@@ -82,4 +82,15 @@ def test_extremely_large_numeric_thresholds_are_rejected():
 )
 def test_motion_gate_threshold_boundaries(confidence, distance, expected):
     """Make inclusive thresholds and near-boundary blocking behavior explicit."""
-    assert SafetyGate().allow_motion(NavigationState(confidence, distance)) is expected
+    assert SafetyGate().allow_motion(NavigationState(confidence, distance, safety_sensors_healthy=True, operator_link_healthy=True)) is expected
+
+
+def test_missing_safety_sensor_health_or_operator_link_blocks_motion():
+    gate = SafetyGate()
+    assert not gate.allow_motion(NavigationState(0.95, 2.0))
+    assert not gate.allow_motion(NavigationState(
+        0.95, 2.0, safety_sensors_healthy=True, operator_link_healthy=False
+    ))
+    assert not gate.allow_motion(NavigationState(
+        0.95, 2.0, safety_sensors_healthy=False, operator_link_healthy=True
+    ))
