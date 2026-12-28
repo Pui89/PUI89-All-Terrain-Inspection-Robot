@@ -37,12 +37,12 @@ class FusionResult:
 
 
 class MultimodalFusion:
-    """Deterministic baseline fusion; a learned fusion model can replace it without changing the API."""
+    """Deterministic weighted-vote baseline; not a calibrated fusion model."""
 
     def fuse(self, evidence: Iterable[ModalityEvidence]) -> FusionResult:
         items = tuple(evidence)
         if not items:
-            return FusionResult("unknown_substance", 0.0, 0.0, (), False, 0)
+            return FusionResult("unknown_inspection_state", 0.0, 0.0, (), False, 0)
         scores: dict[str, float] = {}
         modality_labels: dict[str, set[str]] = {}
         for item in items:
