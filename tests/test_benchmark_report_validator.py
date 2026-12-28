@@ -4,16 +4,16 @@ from tools.validate_benchmark_report import validate_report
 def valid_report():
     return {
         "schema_version": "1.0",
-        "project": "multimodal-narcotics-screening-robot",
-        "run_id": "screening-run-0001",
+        "project": "pui89-sentinel-inspection-robot",
+        "run_id": "sentinel-run-0001",
         "run_date_utc": "2026-10-09T02:00:00Z",
-        "dataset": {"name": "authorized-screening-scenes", "version": "v1", "split": "held-out"},
-        "model": {"name": "screening-baseline", "version": "commit:abc123"},
+        "dataset": {"name": "authorized-inspection-scenes", "version": "v1", "split": "held-out"},
+        "model": {"name": "inspection-baseline", "version": "commit:abc123"},
         "hardware": {"platform": "CPU test runner"},
         "software": {"os": "Ubuntu", "python": "3.12"},
         "config": {"seed": 42},
         "metrics": {
-            "screening": {"precision": 0.8, "recall": 0.7, "false_positive_rate": 0.1},
+            "inspection": {"precision": 0.8, "recall": 0.7, "false_positive_rate": 0.1},
             "uncertainty": {"abstention_rate": 0.2, "expected_calibration_error": 0.08},
             "systems": {"latency_p95_ms": 120.0},
             "review": {"audit_completeness": 1.0},
