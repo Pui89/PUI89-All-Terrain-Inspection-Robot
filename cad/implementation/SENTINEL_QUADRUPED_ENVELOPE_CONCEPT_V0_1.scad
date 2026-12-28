@@ -3,7 +3,7 @@
 $fn=32;
 L=925; W=500; H=625; // midpoint of current preliminary envelope ranges
 body_l=460; body_w=260; body_h=160; body_z=350;
-module ref_envelope(){%color([0.1,0.35,0.7,0.07]) cube([L,W,H],center=true);}
+module ref_envelope(){%color([0.1,0.35,0.7,0.07]) translate([-L/2,-W/2,0]) cube([L,W,H]);}
 module link(a,b,d=42){hull(){translate(a)sphere(d=d);translate(b)sphere(d=d);}}
 module leg(sx,sy){
  hip=[sx*190,sy*100,body_z+35];
