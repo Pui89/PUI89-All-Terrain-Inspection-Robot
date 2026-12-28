@@ -20,32 +20,29 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Prepare review branch before generating audit files
+        shell: bash
+        run: |
+          set -euo pipefail
+          BRANCH="automation/free-resource-audit"
+          git fetch origin main
+          git fetch origin "$BRANCH" || true
+          git switch --force-create "$BRANCH" origin/main
       - name: Audit links and repeated explicit paid-upgrade signals; prune resource rows
         env:
           LINK_AUDIT_FILES: |
             docs/FREE_FIRST_RESOURCE_CATALOGUE.md
         run: python .github/scripts/audit_free_resource_links.py
-      - name: Create or update a review branch and pull request
+      - name: Commit audit state and create or update pull request
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
           BRANCH="automation/free-resource-audit"
-          PATCH_FILE="$(mktemp)"
-          git diff --binary > "$PATCH_FILE"
-          if [ ! -s "$PATCH_FILE" ]; then
-            echo "No tracked audit changes to propose."
-            exit 0
-          fi
-
-          # Repository rules require all changes to enter main through a PR.
-          git fetch origin main
-          git switch --force-create "$BRANCH" origin/main
-          git apply "$PATCH_FILE"
           git add .github/link-audit-state.json FREE_RESOURCE_LINK_AUDIT.md docs/FREE_FIRST_RESOURCE_CATALOGUE.md
           if git diff --cached --quiet; then
-            echo "No audit changes remain after rebasing on main."
+            echo "No audit state or catalogue changes to propose."
             exit 0
           fi
           git config user.name "github-actions[bot]"
