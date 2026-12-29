@@ -343,6 +343,10 @@ The canonical product identity is **PUI89 Sentinel — All-Terrain Inspection Ro
 The first hardware-cost estimate remains **TBD** until the supervised mission, operating envelope, quadruped base, payload, sensor configuration, exact parts, origin evidence and dated quotations are defined. See the [six-product BOM and cost framework](https://github.com/Pui89/PUI89-Research/blob/main/docs/PROTOTYPE_BOM_AND_COST_FRAMEWORK.md).
 
 
+## Active Shared AI Core inspection adapter
+
+The active product-specific adapter is documented in [Sentinel Shared AI Core Adapter — Active Inspection Scope v0.1](docs/engineering/PUI89_SENTINEL_SHARED_CORE_INSPECTION_ADAPTER_V0.1.md). It emits synthetic, human-reviewed industrial-inspection observations and advisory-only proposals. Historical narcotics/X-ray screening adapters remain legacy archive material and are not current Sentinel capability.
+
 ## Current inspection scope and historical screening archive
 
 The active Sentinel product is the **PUI89 Sentinel — All-Terrain Inspection Robot Dog**, a human-supervised quadruped for authorised environmental and industrial inspection. Narcotics screening, X-ray, forensic spectra/datasets, chemical identification and enforcement are excluded. Historical screening-era documents, code and workflow definitions are retained only for traceability and are indexed in [Legacy Screening Archive Notice](docs/legacy-screening/README.md). Their presence does not indicate active functionality or approval.
