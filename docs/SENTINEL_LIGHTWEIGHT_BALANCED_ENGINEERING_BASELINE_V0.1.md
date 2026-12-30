@@ -15,13 +15,13 @@ The phrase *all-terrain* remains a development direction. The eventual operating
 
 | Parameter | Preliminary baseline | Status |
 |---|---:|---|
-| Complete robot target mass | **18–22 kg** | Approved direction for engineering study; not measured or validated |
-| Payload capacity | TBD | Must be derived from mission and stability/actuator analysis |
-| External mission payload | Excluded from target mass unless explicitly defined in the future mass budget | Definition to be confirmed at detailed design |
+| Empty robot mass target | **25–35 kg** | Preliminary target including battery, baseline sensors, compute and covers; not measured or validated |
+| Carried mission payload | **5–8 kg** | Preliminary external payload target; must be checked against centre-of-gravity, joint torque, thermal and endurance budgets |
+| Maximum operating-mass design envelope | **≤43 kg** | Empty robot plus carried payload upper design envelope; not a validated rating |
 | Battery, baseline sensors, onboard compute and protective covers | Include in complete-robot mass accounting | Engineering accounting rule |
-| Dimensions, height, footprint and leg reach | TBD | Do not freeze before mission definition and CAD/layout study |
+| Nominal external envelope | **950 × 500 × 625 mm (L × W × H)** | Preliminary target only; sensor mast and gait-dependent extremes remain separately dimensioned |
 
-The 18–22 kg range is a target for the complete baseline robot, including its battery, baseline sensors, onboard computing and protective covers. Any mission payload must be separately declared in the mass budget. The final mass may change if calculations show that safety, durability, stability or useful endurance cannot be met within this range. No physical prototype mass is claimed.
+The current portfolio baseline is 25–35 kg empty robot mass, 5–8 kg carried payload and a maximum operating-mass design envelope of 43 kg. This supersedes the earlier 18–22 kg complete-robot and 2–4 kg payload study. No physical prototype mass or rated payload is claimed.
 
 ## 3. Design priorities
 
@@ -72,7 +72,7 @@ Passing one gate does not imply passing later gates. Simulation is not physical 
 
 ## 7. Decision record
 
-The user approved the lightweight-to-balanced inspection and exploration direction and the **18–22 kg preliminary complete-robot target** on 2026-11-21. This is a design-study baseline only. Detailed dimensions, payload, actuator architecture, battery, runtime, cost and operating envelope remain open engineering decisions.
+The user approved the lightweight-to-balanced inspection and exploration direction and an **18–22 kg preliminary complete-robot target** on 2026-11-21. **Historical record only — superseded on 2026-12-26** by the current 25–35 kg empty-robot target, 5–8 kg carried payload and ≤43 kg maximum operating-mass design envelope. No prototype mass or rated payload is claimed.
 
 ## 8. Relationship to existing requirements
 

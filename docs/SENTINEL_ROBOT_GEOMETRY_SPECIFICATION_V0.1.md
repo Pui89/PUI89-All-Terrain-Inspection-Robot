@@ -1,8 +1,8 @@
 # Sentinel Robot Geometry Specification v0.1
-**Status:** Parameter specification for engineering modelling; no dimensions are frozen.
+**Status:** Parameter specification for engineering modelling; nominal portfolio envelope is proposed, not frozen or validated.
 
 ## 1. Purpose
-Define the geometric and mass-property inputs required before credible kinematic, stability, inverse-dynamics, actuator and packaging calculations can be completed. This document deliberately defines variables and measurement methods rather than inventing dimensions.
+Define the geometric and mass-property inputs required before credible kinematic, stability, inverse-dynamics, actuator and packaging calculations can be completed. **Current nominal external envelope target:** 950 × 500 × 625 mm (L × W × H). **Mass target:** 25–35 kg empty robot plus 5–8 kg carried payload; ≤43 kg maximum operating-mass design envelope. Detailed body, stance, leg and sensor geometry remain parameters to be measured and verified.
 
 ## 2. Coordinate frames
 Adopt and document a consistent right-handed coordinate convention:
@@ -43,7 +43,7 @@ For every part and assembly, record:
 - Source of density/material data and uncertainty.
 - Measured mass and balance/CoG measurement once a physical article exists.
 
-Separate the complete robot's baseline mass from mission payload. The preliminary 18–22 kg target applies to the complete robot as defined in the mass-budget framework; do not silently exclude legs, feet, actuators, battery/BMS, compute, baseline sensors, wiring or covers.
+Separate the complete robot's empty baseline mass from mission payload. The current preliminary 25–35 kg target applies to the empty robot including legs, feet, actuators, battery/BMS, compute, baseline sensors, wiring and covers; carried payload is 5–8 kg and the maximum operating-mass design envelope is 43 kg. These are not rated values.
 
 ## 5. Kinematic and stability inputs
 Before calculating workspace or stability, define:
