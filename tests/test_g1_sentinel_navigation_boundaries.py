@@ -14,7 +14,7 @@ class SentinelG1NavigationBoundaryTests(unittest.TestCase):
 
     def test_exact_configured_boundary_is_accepted_by_reference_gate(self):
         self.assertTrue(self.gate.allow_motion(
-            NavigationState(localization_confidence=0.70, obstacle_distance_m=0.50)
+            NavigationState(localization_confidence=0.70, obstacle_distance_m=0.50, safety_sensors_healthy=True, operator_link_healthy=True)
         ))
 
     def test_values_below_each_boundary_are_rejected(self):
